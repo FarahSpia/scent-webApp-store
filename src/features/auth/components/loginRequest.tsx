@@ -25,7 +25,8 @@ export default function LoginRequest () {
       console.log("pending:",pending,"state:",state);
 
       if(state.success){
-        redirect(`/login?email=${phoneNumber}&resetCode=${state.data?.otpCode}`)
+        redirect(`/login/verification?phoneNumber=${phoneNumber}&otpCode=${state.data?.otpCode}`)
+        
       }
 
     return(

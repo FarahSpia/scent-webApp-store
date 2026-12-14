@@ -28,7 +28,7 @@ export async function handleAsyncAction<T>(
             status: error.statusCode,
             message: error?.message,
             error:{
-              code:error.error.code
+              code:error?.error?.code
             }
         }
        console.log("Api Error : ",Error) 
@@ -37,7 +37,7 @@ export async function handleAsyncAction<T>(
     
     return {
         success:false,
-        message:"unkhown error",
+        message:"eternal server error",
         status:500,
         error:error
     }

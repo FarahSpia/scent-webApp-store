@@ -12,6 +12,31 @@ const nextConfig: NextConfig = {
       },
     },
   },
+
+   async rewrites() {
+    return [
+      {
+        source: "/api/:path*",
+        destination: "https://scent-store-backend.onrender.com/:path*",
+      },
+    ];
+  },
+
+  // images: {
+  // domains: ['https']
+  // }
+
+  images: {
+     remotePatterns: [
+       {
+         protocol: "https",
+         hostname: "scent-store-backend.onrender.com",
+         pathname: "/uploads/**",
+       },
+     ],
+   },
+
+  
 };
 
 export default nextConfig;

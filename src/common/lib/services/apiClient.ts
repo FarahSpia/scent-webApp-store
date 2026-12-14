@@ -1,14 +1,19 @@
+// import { getAuthToken } from "./authToken";
 
-import { cookies } from "next/headers"; 
 
- type ApiOptions = RequestInit & {
+ export type ApiOptions = RequestInit & {
   params?: Record<string, string | number | boolean | undefined>;
   next?: { revalidate?: number | false; tags?: string[] };
   cache?: RequestCache;
+  auth?:boolean
 };
 
-const BASE_URL = process.env.API_URL!;
-
+const BASE_URL = 
+ typeof window === "undefined" ?
+  process.env.API_URL! 
+  : "";
+ 
+  // console.log("BASE_URL ===",BASE_URL);  
 
  export interface ApiErrorResponse {
   success: boolean
@@ -42,24 +47,13 @@ export class ApiError extends Error {
   }
 }
 
-async function getAuthToken(): Promise<string | undefined> {
-  if (typeof window === "undefined") {
-    // Server
-    const cookieStore = await cookies();
-    return cookieStore.get("access_token")?.value;
-  }
-  // Client – read from cookie or memory
-  return document.cookie
-    .split("; ")
-    .find((row) => row.startsWith("access_token="))
-    ?.split("=")[1];
-}
 
 
-async function request<T>(endpoint: string, options: ApiOptions = {}): Promise<T> {
-  const { params, next, cache, headers: customHeaders, ...rest } = options;
 
-  let url = endpoint.startsWith("http")
+async function request<T>(endpoint: string,options: ApiOptions = {}): Promise<T> {
+  const { params, next, cache,headers: customHeaders, ...rest } = options;
+
+  let url = endpoint.startsWith("http") || endpoint.startsWith("https")
     ? endpoint
     : `${BASE_URL}${endpoint.startsWith("/") ? endpoint : `/${endpoint}`}`;
 
@@ -78,15 +72,18 @@ async function request<T>(endpoint: string, options: ApiOptions = {}): Promise<T
     ...Object.fromEntries(new Headers(customHeaders || {}).entries()),
   });
 
-
-  const token = await getAuthToken();
-  if (token) headers.set("Authorization", `Bearer ${token}`);
+   
+  // if(auth){
+  //   const token = await getAuthToken();
+  //   if(token) headers.set("Authorization", `Bearer ${token}`);
+  // }
 
   const res = await fetch(url, {
     ...rest,
     headers,
     next,
     cache,
+    credentials: "include",
   });
 
   const contentType = res.headers.get("content-type");
@@ -137,4 +134,23 @@ export const api = {
 
   delete: <T>(url: string, options?: ApiOptions) =>
     request<T>(url, { ...options, method: "DELETE" }),
+
+
+  //raw method
+
+  async postRaw<T>(endpoint: string, body?: unknown, options?: RequestInit) {
+  const response = await fetch(`${BASE_URL}${endpoint}`, {
+    method: "POST",
+    ...options,
+    headers: {
+      "Content-Type": "application/json",
+      ...options?.headers,
+    },
+    body: body ? JSON.stringify(body) : undefined,
+  });
+
+  const data: T = await response.json();
+  return { data, response };
+}
+
 };
