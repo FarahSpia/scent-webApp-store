@@ -1,16 +1,11 @@
-
-import { getProductList } from "../service/product.service";
 import type { productList } from "../types/product.type";
 import Cards from "./Cards"
 
-export default async function Lists(){
+export default async function Lists({products}:{products:productList[]}){
    
-    const lists = await getProductList();
-      const products = lists?.data;
-
     return(
         <>
-        <div className=" h-[40px] border">
+        <div className="w-full flex flex-row items-center p-1 border">
            {products ? products.map((e:productList)=>(
              <Cards key={e.id} data={e}/>
   
@@ -20,3 +15,4 @@ export default async function Lists(){
         </>
     )
 }
+

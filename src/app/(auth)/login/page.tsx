@@ -1,12 +1,10 @@
+"use cache"
 import LoginRequestFeild from "@/src/features/auth/components/loginRequest";
 import PIZA from "@/src/common/assets/icons/PIZA.png"
 import Image from "next/image"
 
 
-export default  function  Login() {
-   
-   const currentStep = < LoginRequestFeild/>;
-
+export default async  function  Login() {
        
     return (
          <div className="flex flex-col items-center gap-5 w-[430px] max-md:w-[80%] ">
@@ -22,7 +20,7 @@ export default  function  Login() {
               
            </header>
 
-           {currentStep}
+           <LoginRequestFeild/>
 
            </div>
     )
