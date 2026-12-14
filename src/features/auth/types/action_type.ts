@@ -6,8 +6,10 @@ interface loginRequest {
 }
 
 interface loginCompeletation {
-     userId:string,
-     role:role ,
+     user:{
+          userId:string,
+         role:role | undefined ,
+     }, 
      accessToken:string
 }
 

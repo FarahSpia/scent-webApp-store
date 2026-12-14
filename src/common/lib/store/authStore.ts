@@ -1,36 +1,48 @@
-import {create} from "zustand";
+import { create } from "zustand";
 import { persist, createJSONStorage } from "zustand/middleware";
-import type {userInfo} from "../../types/auth.type";
+import type { userInfo } from "../../types/auth.type";
 
-
-interface authState{
-      user:userInfo
-      isAuthenticate:boolean
-      login:({userId,role}:userInfo)=>void
+interface authState {
+  user: userInfo;
+  isAuthenticate: boolean;
+  hasHydrated: boolean;
+  login: ({ userId, role }: userInfo) => void;
+  logout: () => void;
+  setHasHydrated: (state: boolean) => void;
 }
 
-const emptyUser:userInfo = {
-     userId:undefined,
-     role:undefined,
-}
-
+const emptyUser: userInfo = {
+  userId: undefined,
+  role: undefined,
+};
 
 export const useAuthStore = create<authState>()(
-    persist(
+  persist(
+    (set) => ({
+      user: emptyUser,
+      isAuthenticate: false,
+      hasHydrated: false,
 
-       (set)=> ({
-           user:emptyUser,
-           isAuthenticate:false,
-          
-           login: ({userId,role}:userInfo)=> set({user:{userId,role},isAuthenticate:true}),
+      login: ({ userId, role }: userInfo) =>
+        set({ user: { userId, role }, isAuthenticate: true }),
 
-           logout:()=> set({user:emptyUser,isAuthenticate:false})
-   
-       }),
-       {
-        name: "auth-storage", //keyof localstorage
-       storage: createJSONStorage(() => localStorage), 
-       }
+      logout: () => {
+        set({ user: emptyUser, isAuthenticate: false });
+        useAuthStore.persist.clearStorage(); // optional: removes "auth-storage" from localStorage
+      },
 
-    )
-)
+      setHasHydrated: (state) => set({ hasHydrated: state }),
+    }),
+    {
+      name: "auth-storage",
+      storage: createJSONStorage(() => localStorage),
+      partialize: (state) => ({
+        user: state.user,
+        isAuthenticate: state.isAuthenticate,
+      }),
+      onRehydrateStorage: () => (state) => {
+        state?.setHasHydrated(true);
+      },
+    }
+  )
+);

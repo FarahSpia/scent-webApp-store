@@ -3,7 +3,7 @@
 //components
 import SubmitButton from "@/src/common/ui/buttons/SubmitBt";
 import VerifyInput from "@/src/features/auth/ui/verifyInput"
-
+import { useAuthStore } from "@/src/common/lib/store/authStore";
 import {redirect,useSearchParams } from "next/navigation";
 import {useState,useActionState} from "react";
 
@@ -22,6 +22,7 @@ export default function Verification() {
      const searchParams = useSearchParams();
       const phoneNumber = searchParams.get("phoneNumber") ?? undefined;
     const[code,setCode] = useState<string>("");
+    const login = useAuthStore((state)=> state.login);
 
     async function  login_verification(
       prevState:loginVerification_action,
@@ -35,7 +36,12 @@ export default function Verification() {
     
       const response = await handleAsyncAction(api.post<loginVerification_action>("/api/auth/login/otpCode",data,{auth:false}));
       const accessToken = response.data?.accessToken;
-      if(response.success && accessToken){
+      const user = response.data?.user;
+
+      if(response.success && accessToken && user){
+
+        login({userId:user.userId,role:user.role});
+
         await setAccessToken(accessToken);
         // document.cookie = `accessToken=${accessToken}; path=/; max-age=${15 * 60}; SameSite=Lax`;
       }
@@ -46,10 +52,10 @@ export default function Verification() {
 
 
       
-    const action:loginVerification_action = {success:false,data:{userId:"",role:"USER",accessToken:""}}
+    const action:loginVerification_action = {success:false,data:{user:{userId:"",role:undefined},accessToken:""}}
 
-     const [state,formAction,pending] = useActionState(login_verification,action);
-       console.log("pending :",pending,"state :",state);
+     const [state,formAction] = useActionState(login_verification,action);
+      //  console.log("pending :",pending,"state :",state);
 //    useEffect(()=>{
 //             console.log("response",state)
 //              if(state?.status) toast_errorHandling(Number(state.status));
