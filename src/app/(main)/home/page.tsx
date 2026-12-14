@@ -13,15 +13,13 @@ async function ProductList(){
       if(token){
         const lists = await getUserProductList();
         const products = lists?.data || [];
-        // console.log("user productList")
+        // console.log("user productList") 
       return <ListCards products={products}/>
       }
       const lists = await getProductList();
       const products = lists?.data || [];
       // console.log("public productList")
       return <ListCards products={products}/>
-      
-
 }
 
 export default function Home() {
