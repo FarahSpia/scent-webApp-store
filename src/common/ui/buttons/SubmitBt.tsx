@@ -1,4 +1,6 @@
 'use client'
+import { useFormStatus } from "react-dom";
+
 interface submitType {
     subLabel:string,
     btColor?: "red" | "green"
@@ -7,12 +9,15 @@ interface submitType {
 
 export default function SubmitBt ({subLabel,btColor}:submitType) {
 
-    const BG = btColor === "red" ? "#FF5555" : btColor ==="green" ? "#8CFF45" : "#586CFF"
-    
+    const { pending } = useFormStatus();
+
+    const color = btColor === "red" ? "bg-light-error text-light-primary-foreground"
+                : btColor === "green" ? "bg-light-success text-light-primary-foreground"
+                : "bg-light-foreground text-light-background"
 
     return (
-    <button type="submit" style={{backgroundColor:BG}} className={` whitespace-nowrap py-3 w-full rounded-[16px] ${btColor ? "" :"text-[white]"}  font-medium text-center`}>
-     {subLabel}
+    <button type="submit" disabled={pending} className={` whitespace-nowrap py-3 w-full rounded-[12px] cursor-pointer transition-opacity hover:opacity-90 disabled:opacity-60 disabled:cursor-not-allowed ${color} font-medium text-center`}>
+     {pending ? "لطفا صبر کنید..." : subLabel}
     </button>
     )
 }
