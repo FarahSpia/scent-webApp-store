@@ -5,14 +5,16 @@ import SubmitButton from "@/src/common/ui/buttons/SubmitBt";
 import VerifyInput from "@/src/features/auth/ui/verifyInput"
 import { useAuthStore } from "@/src/common/lib/store/authStore";
 import {redirect,useSearchParams } from "next/navigation";
-import {useState,useActionState} from "react";
+import {useState,useActionState,useEffect} from "react";
+import { toast } from "sonner";
 
 //util/service
 
 import type { loginVerification_action } from "../types/action_type";
 import { handleAsyncAction } from "@/src/common/lib/services/responseHandler";
 import { setAccessToken } from "@/src/common/lib/services/authToken";
-import { api } from "@/src/common/lib/services/apiClient";
+import { api, ApiError } from "@/src/common/lib/services/apiClient";
+import { loginVerificationSchema } from "../schema/auth.schema";
 
 // import { login_verification } from "../service/auth.service";
 // import toast_errorHandling from "@/util/hooks/errorHandling";
@@ -29,12 +31,28 @@ export default function Verification() {
       formData:FormData
     ):Promise<loginVerification_action> {
       
-      const data = {
-          phoneNumber: formData.get("phoneNumber") as string,
-          otpCode: formData.get("otpCode") as string,
+      const parsed = loginVerificationSchema.safeParse({
+          phoneNumber: formData.get("phoneNumber"),
+          otpCode: formData.get("otpCode"),
+      });
+
+      if(!parsed.success){
+        return { success:false, status:400, message:parsed.error.issues[0].message };
       }
-    
-      const response = await handleAsyncAction(api.post<loginVerification_action>("/api/auth/login/otpCode",data,{auth:false}));
+
+      const data = parsed.data;
+
+      let response:loginVerification_action;
+
+      try {
+        response = await handleAsyncAction(api.post<loginVerification_action>("/api/auth/login/otpCode",data,{auth:false}));
+      } catch (error:unknown) {
+        // api runs on client here, so turn the thrown ApiError into a normal response
+        if(error instanceof ApiError){
+          return { success:false, status:error.statusCode, message:error.message};
+        }
+        return { success:false, status:500, message:"خطایی رخ داد، دوباره تلاش کنید" };
+      }
       const accessToken = response.data?.accessToken;
       const user = response.data?.user;
 
@@ -55,6 +73,10 @@ export default function Verification() {
     const action:loginVerification_action = {success:false,data:{user:{userId:"",role:undefined},accessToken:""}}
 
      const [state,formAction] = useActionState(login_verification,action);
+
+     useEffect(()=>{
+        if(!state.success && state.status) toast.error(state.message || "خطایی در سرور رخ داده است");
+     },[state])
       //  console.log("pending :",pending,"state :",state);
 //    useEffect(()=>{
 //             console.log("response",state)
@@ -82,8 +104,8 @@ export default function Verification() {
             <div className="flex justify-center w-full ">
               <VerifyInput length={6} onComplete={setCode} />
             </div>
-                        
-          <SubmitButton subLabel="ارسال کد تایید"  />
+
+          <SubmitButton subLabel="ورود"  />
 
 
         </form>

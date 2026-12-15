@@ -23,7 +23,7 @@ async function ProductList(){
 }
 
 export default function Home() {
-
+ 
   return (
     <>
         <div>

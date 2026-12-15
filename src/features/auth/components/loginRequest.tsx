@@ -6,7 +6,8 @@ import Input from "@/src/common/ui/inputs/input"
 
 // import Link from "next/link"
 import { redirect} from "next/navigation";
-import { useActionState,useState} from "react"
+import { useActionState,useEffect,useState} from "react"
+import { toast } from "sonner";
 
 
 import { 
@@ -21,8 +22,11 @@ export default function LoginRequest () {
     
     const action:loginRequest_action = {success:false,data:{otpCode:"undefined"}}   
 
-    const [state,formAction,pending] = useActionState(login_Request,action);
-      console.log("pending:",pending,"state:",state);
+    const [state,formAction] = useActionState(login_Request,action);
+
+    useEffect(()=>{
+      if(!state.success && state.status) toast.error(state.message || "خطایی در سرور رخ داده است");
+    },[state])
 
       if(state.success){
         redirect(`/login/verification?phoneNumber=${phoneNumber}&otpCode=${state.data?.otpCode}`)
@@ -33,8 +37,8 @@ export default function LoginRequest () {
        <>
         <form action={formAction}   className="flex flex-col gap-5 w-full ">
 
-       <Input setEmail={setphoneNumber} email={phoneNumber}  type="text" name="phoneNumber" placeHolder="ایمیل خود را وارد کنید:"
-         label="شماره تلفن"  errors={state?.message} />
+       <Input setEmail={setphoneNumber} email={phoneNumber}  type="text" name="phoneNumber" placeHolder="۰۹۱۲۳۴۵۶۷۸۹"
+         label="شماره موبایل" />
 
        
           <SubmitButton subLabel="ارسال کد تایید"   />

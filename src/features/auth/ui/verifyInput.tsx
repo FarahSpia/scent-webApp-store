@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState, ClipboardEvent, KeyboardEvent, ChangeEvent } from "react";
-import Image from "next/image"
+import { toEnglishDigits, toPersianDigits } from "@/src/common/lib/util/digits";
 
 //assets
 // import Timer from "@/assets/ico/auth/timer-ico.png"
@@ -36,7 +36,7 @@ export default function OtpInput({ length = 6, onComplete }: OtpInputProps) {
   }, [otp, onComplete]);
 
   const handleChange = (e: ChangeEvent<HTMLInputElement>, index: number) => {
-    const value = e.target.value;
+    const value = toEnglishDigits(e.target.value);
 
     if (!/^\d?$/.test(value)) return;
 
@@ -56,7 +56,7 @@ export default function OtpInput({ length = 6, onComplete }: OtpInputProps) {
   };
 
   const handlePaste = (e: ClipboardEvent<HTMLDivElement>) => {
-    const pasted = e.clipboardData.getData("text").slice(0, length);
+    const pasted = toEnglishDigits(e.clipboardData.getData("text")).slice(0, length);
 
     if (!/^\d+$/.test(pasted)) return;
 
@@ -71,7 +71,7 @@ export default function OtpInput({ length = 6, onComplete }: OtpInputProps) {
   const formatTime = (seconds: number): string => {
     const m = Math.floor(seconds / 60);
     const s = seconds % 60;
-    return `${m}:${s.toString().padStart(2, "0")}`;
+    return toPersianDigits(`${m}:${s.toString().padStart(2, "0")}`);
   };
 
 
@@ -88,16 +88,16 @@ export default function OtpInput({ length = 6, onComplete }: OtpInputProps) {
             }}
             type="text"
             maxLength={1}
-            value={digit}
+            value={toPersianDigits(digit)}
             onChange={(e) => handleChange(e, index)}
             onKeyDown={(e) => handleKeyDown(e, index)}
-            className="w-[66px] max-md:w-[50px] h-[66px] max-md:h-[50px] text-center text-xl border-2 border-[#EAEAEA] outline-[black]/90 rounded-[16px]"
+            className="w-[56px] max-md:w-[44px] h-[56px] max-md:h-[44px] text-center text-xl bg-light-surface text-light-foreground border border-light-border focus:border-light-primary outline-none transition-colors rounded-[12px]"
           />
         ))}
       </div>
 
       <div className="w-full flex justify-start">
-      <div className=" bg-[#586CFF30] text-purple-700 px-4 py-2 rounded-full text-sm flex gap-2 font-medium items-center">
+      <div className=" bg-light-secondary text-light-secondary-foreground px-4 py-2 rounded-full text-sm flex gap-2 font-medium items-center">
         {/* {timeLeft !=0 && <Image alt='timer' src={Timer}/>} */}
         {timeLeft != 0 ? formatTime(timeLeft) : <button type="button" onClick={()=> window.location.reload()}>دریافت دوباره کد</button>}
       </div>

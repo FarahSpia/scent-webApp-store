@@ -28,23 +28,30 @@ const BASE_URL =
 export class ApiError extends Error {
   success: boolean;
   message: string;
-  error: {
-    code: string
-    [key: string]: unknown
+  error?: {
+    code: string;
+    [key: string]: unknown;
   };
-  data: ApiErrorResponse;
+  data: Partial<ApiErrorResponse>;
   statusCode: number;
 
-  constructor(response: ApiErrorResponse, statusCode: number = 500) {
-    super(response.message);
-    this.success = response.success;
-    this.message = response.message;
-    this.error = response.error;
-    this.data = response;
-    this.statusCode = statusCode;
-    this.name = 'ApiError';
-    Object.setPrototypeOf(this, ApiError.prototype);
-  }
+  constructor(response: Partial<ApiErrorResponse> = {}, statusCode: number = 500) {
+  const defaultMessage =
+    statusCode === 500
+      ? 'Internal server error. Please try again later.'
+      : 'Something went wrong.';
+
+  const message = response?.message || defaultMessage;
+
+  super(message);
+  this.success = response?.success ?? false;
+  this.message = message;
+  this.error = response?.error;
+  this.data = response;
+  this.statusCode = statusCode;
+  this.name = 'ApiError';
+  Object.setPrototypeOf(this, ApiError.prototype);
+}
 }
 
 

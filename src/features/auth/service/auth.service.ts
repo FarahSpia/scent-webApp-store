@@ -9,15 +9,22 @@ import type {
     loginVerification_action,
     logout_action
 } from "../types/action_type";
+import { loginRequestSchema, loginVerificationSchema } from "../schema/auth.schema";
 
 export async function login_Request(
  prevState:loginRequest_action ,
  formData:FormData
 ):Promise<loginRequest_action>{
 
-  const data = {
-    phoneNumber: formData.get("phoneNumber") as string,
-  };
+  const parsed = loginRequestSchema.safeParse({
+    phoneNumber: formData.get("phoneNumber"),
+  });
+
+  if(!parsed.success){
+    return { success:false, status:400, message:parsed.error.issues[0].message };
+  }
+
+  const data = parsed.data;
 
   const response = await handleAsyncAction(api.post<loginRequest_action>("/auth/login",data));
  
@@ -31,10 +38,16 @@ export async function  login_verification(
   formData:FormData
 ):Promise<loginVerification_action> {
   
-  const data = {
-      phoneNumber: formData.get("phoneNumber") as string,
-      otpCode: formData.get("otpCode") as string,
+  const parsed = loginVerificationSchema.safeParse({
+      phoneNumber: formData.get("phoneNumber"),
+      otpCode: formData.get("otpCode"),
+  });
+
+  if(!parsed.success){
+    return { success:false, status:400, message:parsed.error.issues[0].message };
   }
+
+  const data = parsed.data;
 
   const response = await handleAsyncAction(api.post<loginVerification_action>("/auth/login/otpCode",data));
   const accessToken = response.data?.accessToken;
