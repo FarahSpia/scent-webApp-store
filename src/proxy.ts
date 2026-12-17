@@ -8,11 +8,11 @@ export async function proxy(req: NextRequest) {
  const refreshToken = req.cookies.get("refreshToken")?.value;
  const accessToken = req.cookies.get("accessToken")?.value;
 
-  console.log("🔍 proxy:", pathname, "refreshToken:", !!refreshToken)
+  // console.log("🔍 proxy:", pathname, "refreshToken:", !!refreshToken)
 
   if (pathname.startsWith("/home") && !accessToken && refreshToken) {
 
-      console.log("refreshToken :",refreshToken)
+      // console.log("refreshToken :",refreshToken)
 
       // interface resType extends Response {
       //       success:boolean,

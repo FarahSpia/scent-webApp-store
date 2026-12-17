@@ -9,13 +9,23 @@ interface variants {
      isDefault:boolean
 }
 
+interface image{
+     id:string,
+     url:string,
+     alt:string,
+     productId:string,
+     sortOrder:number,
+     isMain:boolean,
+     createdAt:string
+}
+
 
 export interface productList {
       id:string,
       title:string,
       slug:string,
       shortDescription:string,
-      images:unknown[],
+      images:image[],
       favorites:unknown,
       rateAvg:number,
       rateCount:number,
