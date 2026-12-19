@@ -1,0 +1,1492 @@
+[
+    {
+      "title": "سکوتِ جنگل",
+      "shortDescription": "ترکیبی آرام از سدر، خزه و چوب صندل",
+      "description": "محصول سکوتِ جنگل از مجموعه رایحه‌های طبیعت نَفَس، با ترکیبی از ترکیبی آرام از سدر، خزه و چوب صندل فضایی آرامش‌بخش و دلنشین ایجاد می‌کند.",
+      "details": {
+        "brand": "نَفَس (Nafas)",
+        "origin": "Iran",
+        "gender": "unisex"
+      },
+      "howToUse": "چوب‌ها را در بطری بگذارید. برای شروع ۳ تا ۴ چوب کافی است؛ هر هفته آن‌ها را برگردانید.",
+      "Warning": "دور از دسترس کودکان و تابش مستقیم آفتاب نگه دارید.",
+      "isActive": true,
+      "variants": [
+        {
+          "title": "200ml",
+          "sku": "NFS-DIF-001",
+          "volume": "200ml",
+          "price": 890000,
+          "discount": 10,
+          "stock": 15,
+          "isDefault": true,
+          "isActive": true
+        }
+      ],
+      "categoryIds": [
+        5,
+        2,
+        6
+      ]
+    },
+    {
+      "title": "صبحِ نارنج",
+      "shortDescription": "بهارنارنج، ترنج و مشک سفید",
+      "description": "محصول صبحِ نارنج از مجموعه رایحه‌های طبیعت نَفَس، با ترکیبی از بهارنارنج، ترنج و مشک سفید فضایی آرامش‌بخش و دلنشین ایجاد می‌کند.",
+      "details": {
+        "brand": "نَفَس (Nafas)",
+        "origin": "Iran",
+        "gender": "unisex"
+      },
+      "howToUse": "در فضای اتاق یا روی پارچه اسپری کنید.",
+      "Warning": "دور از دسترس کودکان و تابش مستقیم آفتاب نگه دارید.",
+      "isActive": true,
+      "variants": [
+        {
+          "title": "100ml",
+          "sku": "NFS-SPR-002",
+          "volume": "100ml",
+          "price": 390000,
+          "discount": 0,
+          "stock": 15,
+          "isDefault": true,
+          "isActive": true
+        }
+      ],
+      "categoryIds": [
+        4,
+        2,
+        6
+      ]
+    },
+    {
+      "title": "راهِ سبز",
+      "shortDescription": "سرو، لیمو و رزماری تازه",
+      "description": "محصول راهِ سبز از مجموعه رایحه‌های طبیعت نَفَس، با ترکیبی از سرو، لیمو و رزماری تازه فضایی آرامش‌بخش و دلنشین ایجاد می‌کند.",
+      "details": {
+        "brand": "نَفَس (Nafas)",
+        "origin": "Iran",
+        "gender": "unisex"
+      },
+      "howToUse": "درپوش چوبی را باز کرده و در آینه خودرو آویزان کنید.",
+      "Warning": "دور از دسترس کودکان و تابش مستقیم آفتاب نگه دارید.",
+      "isActive": true,
+      "variants": [
+        {
+          "title": "10ml",
+          "sku": "NFS-CAR-003",
+          "volume": "10ml",
+          "price": 270000,
+          "discount": 0,
+          "stock": 15,
+          "isDefault": true,
+          "isActive": true
+        }
+      ],
+      "categoryIds": [
+        3,
+        6
+      ]
+    },
+    {
+      "title": "عصرِ انجیر",
+      "shortDescription": "انجیر، چای سفید و کهربا",
+      "description": "محصول عصرِ انجیر از مجموعه رایحه‌های طبیعت نَفَس، با ترکیبی از انجیر، چای سفید و کهربا فضایی آرامش‌بخش و دلنشین ایجاد می‌کند.",
+      "details": {
+        "brand": "نَفَس (Nafas)",
+        "origin": "Iran",
+        "gender": "unisex"
+      },
+      "howToUse": "چوب‌ها را در بطری بگذارید. برای شروع ۳ تا ۴ چوب کافی است؛ هر هفته آن‌ها را برگردانید.",
+      "Warning": "دور از دسترس کودکان و تابش مستقیم آفتاب نگه دارید.",
+      "isActive": true,
+      "variants": [
+        {
+          "title": "200ml",
+          "sku": "NFS-DIF-004",
+          "volume": "200ml",
+          "price": 840000,
+          "discount": 10,
+          "stock": 15,
+          "isDefault": true,
+          "isActive": true
+        }
+      ],
+      "categoryIds": [
+        5,
+        2,
+        8
+      ]
+    },
+    {
+      "title": "بارانِ بهار",
+      "shortDescription": "گل یاس، برگ سبز و مشک",
+      "description": "محصول بارانِ بهار از مجموعه رایحه‌های طبیعت نَفَس، با ترکیبی از گل یاس، برگ سبز و مشک فضایی آرامش‌بخش و دلنشین ایجاد می‌کند.",
+      "details": {
+        "brand": "نَفَس (Nafas)",
+        "origin": "Iran",
+        "gender": "unisex"
+      },
+      "howToUse": "در فضای اتاق یا روی پارچه اسپری کنید.",
+      "Warning": "دور از دسترس کودکان و تابش مستقیم آفتاب نگه دارید.",
+      "isActive": true,
+      "variants": [
+        {
+          "title": "100ml",
+          "sku": "NFS-SPR-005",
+          "volume": "100ml",
+          "price": 410000,
+          "discount": 0,
+          "stock": 15,
+          "isDefault": true,
+          "isActive": true
+        }
+      ],
+      "categoryIds": [
+        4,
+        2,
+        7
+      ]
+    },
+    {
+      "title": "شبِ کوهستان",
+      "shortDescription": "چوب سدر، وتیور و فلفل سیاه",
+      "description": "محصول شبِ کوهستان از مجموعه رایحه‌های طبیعت نَفَس، با ترکیبی از چوب سدر، وتیور و فلفل سیاه فضایی آرامش‌بخش و دلنشین ایجاد می‌کند.",
+      "details": {
+        "brand": "نَفَس (Nafas)",
+        "origin": "Iran",
+        "gender": "unisex"
+      },
+      "howToUse": "چوب‌ها را در بطری بگذارید. برای شروع ۳ تا ۴ چوب کافی است؛ هر هفته آن‌ها را برگردانید.",
+      "Warning": "دور از دسترس کودکان و تابش مستقیم آفتاب نگه دارید.",
+      "isActive": true,
+      "variants": [
+        {
+          "title": "200ml",
+          "sku": "NFS-DIF-006",
+          "volume": "200ml",
+          "price": 920000,
+          "discount": 0,
+          "stock": 15,
+          "isDefault": true,
+          "isActive": true
+        }
+      ],
+      "categoryIds": [
+        5,
+        2,
+        8
+      ]
+    },
+    {
+      "title": "نسیمِ دریا",
+      "shortDescription": "نمک دریا، لیمو ترش و مریم‌گلی",
+      "description": "محصول نسیمِ دریا از مجموعه رایحه‌های طبیعت نَفَس، با ترکیبی از نمک دریا، لیمو ترش و مریم‌گلی فضایی آرامش‌بخش و دلنشین ایجاد می‌کند.",
+      "details": {
+        "brand": "نَفَس (Nafas)",
+        "origin": "Iran",
+        "gender": "unisex"
+      },
+      "howToUse": "درپوش چوبی را باز کرده و در آینه خودرو آویزان کنید.",
+      "Warning": "دور از دسترس کودکان و تابش مستقیم آفتاب نگه دارید.",
+      "isActive": true,
+      "variants": [
+        {
+          "title": "10ml",
+          "sku": "NFS-CAR-007",
+          "volume": "10ml",
+          "price": 260000,
+          "discount": 10,
+          "stock": 15,
+          "isDefault": true,
+          "isActive": true
+        }
+      ],
+      "categoryIds": [
+        3,
+        6
+      ]
+    },
+    {
+      "title": "باغِ رز",
+      "shortDescription": "رز دمشقی، صدتومانی و وانیل ملایم",
+      "description": "محصول باغِ رز از مجموعه رایحه‌های طبیعت نَفَس، با ترکیبی از رز دمشقی، صدتومانی و وانیل ملایم فضایی آرامش‌بخش و دلنشین ایجاد می‌کند.",
+      "details": {
+        "brand": "نَفَس (Nafas)",
+        "origin": "Iran",
+        "gender": "unisex"
+      },
+      "howToUse": "چوب‌ها را در بطری بگذارید. برای شروع ۳ تا ۴ چوب کافی است؛ هر هفته آن‌ها را برگردانید.",
+      "Warning": "دور از دسترس کودکان و تابش مستقیم آفتاب نگه دارید.",
+      "isActive": true,
+      "variants": [
+        {
+          "title": "200ml",
+          "sku": "NFS-DIF-008",
+          "volume": "200ml",
+          "price": 880000,
+          "discount": 0,
+          "stock": 15,
+          "isDefault": true,
+          "isActive": true
+        }
+      ],
+      "categoryIds": [
+        5,
+        2,
+        7
+      ]
+    },
+    {
+      "title": "قهوه و وانیل",
+      "shortDescription": "دانه قهوه بو داده، وانیل و کارامل",
+      "description": "محصول قهوه و وانیل از مجموعه رایحه‌های طبیعت نَفَس، با ترکیبی از دانه قهوه بو داده، وانیل و کارامل فضایی آرامش‌بخش و دلنشین ایجاد می‌کند.",
+      "details": {
+        "brand": "نَفَس (Nafas)",
+        "origin": "Iran",
+        "gender": "unisex"
+      },
+      "howToUse": "در فضای اتاق یا روی پارچه اسپری کنید.",
+      "Warning": "دور از دسترس کودکان و تابش مستقیم آفتاب نگه دارید.",
+      "isActive": true,
+      "variants": [
+        {
+          "title": "100ml",
+          "sku": "NFS-SPR-009",
+          "volume": "100ml",
+          "price": 420000,
+          "discount": 0,
+          "stock": 15,
+          "isDefault": true,
+          "isActive": true
+        }
+      ],
+      "categoryIds": [
+        4,
+        2,
+        8
+      ]
+    },
+    {
+      "title": "برگِ چای",
+      "shortDescription": "چای سبز، نعناع و لیمو",
+      "description": "محصول برگِ چای از مجموعه رایحه‌های طبیعت نَفَس، با ترکیبی از چای سبز، نعناع و لیمو فضایی آرامش‌بخش و دلنشین ایجاد می‌کند.",
+      "details": {
+        "brand": "نَفَس (Nafas)",
+        "origin": "Iran",
+        "gender": "unisex"
+      },
+      "howToUse": "چوب‌ها را در بطری بگذارید. برای شروع ۳ تا ۴ چوب کافی است؛ هر هفته آن‌ها را برگردانید.",
+      "Warning": "دور از دسترس کودکان و تابش مستقیم آفتاب نگه دارید.",
+      "isActive": true,
+      "variants": [
+        {
+          "title": "200ml",
+          "sku": "NFS-DIF-010",
+          "volume": "200ml",
+          "price": 850000,
+          "discount": 10,
+          "stock": 15,
+          "isDefault": true,
+          "isActive": true
+        }
+      ],
+      "categoryIds": [
+        5,
+        2,
+        6
+      ]
+    },
+    {
+      "title": "مهِ صبحگاهی",
+      "shortDescription": "اسطوخودوس، اکالیپتوس و چوب سفید",
+      "description": "محصول مهِ صبحگاهی از مجموعه رایحه‌های طبیعت نَفَس، با ترکیبی از اسطوخودوس، اکالیپتوس و چوب سفید فضایی آرامش‌بخش و دلنشین ایجاد می‌کند.",
+      "details": {
+        "brand": "نَفَس (Nafas)",
+        "origin": "Iran",
+        "gender": "unisex"
+      },
+      "howToUse": "در فضای اتاق یا روی پارچه اسپری کنید.",
+      "Warning": "دور از دسترس کودکان و تابش مستقیم آفتاب نگه دارید.",
+      "isActive": true,
+      "variants": [
+        {
+          "title": "100ml",
+          "sku": "NFS-SPR-011",
+          "volume": "100ml",
+          "price": 380000,
+          "discount": 0,
+          "stock": 15,
+          "isDefault": true,
+          "isActive": true
+        }
+      ],
+      "categoryIds": [
+        4,
+        2,
+        6
+      ]
+    },
+    {
+      "title": "عودِ اصیل",
+      "shortDescription": "عود، عنبر و چوب صندل",
+      "description": "محصول عودِ اصیل از مجموعه رایحه‌های طبیعت نَفَس، با ترکیبی از عود، عنبر و چوب صندل فضایی آرامش‌بخش و دلنشین ایجاد می‌کند.",
+      "details": {
+        "brand": "نَفَس (Nafas)",
+        "origin": "Iran",
+        "gender": "unisex"
+      },
+      "howToUse": "چوب‌ها را در بطری بگذارید. برای شروع ۳ تا ۴ چوب کافی است؛ هر هفته آن‌ها را برگردانید.",
+      "Warning": "دور از دسترس کودکان و تابش مستقیم آفتاب نگه دارید.",
+      "isActive": true,
+      "variants": [
+        {
+          "title": "200ml",
+          "sku": "NFS-DIF-012",
+          "volume": "200ml",
+          "price": 980000,
+          "discount": 0,
+          "stock": 15,
+          "isDefault": true,
+          "isActive": true
+        }
+      ],
+      "categoryIds": [
+        5,
+        2,
+        8
+      ]
+    },
+    {
+      "title": "شکوفه سیب",
+      "shortDescription": "شکوفه سیب، هلو و مشک",
+      "description": "محصول شکوفه سیب از مجموعه رایحه‌های طبیعت نَفَس، با ترکیبی از شکوفه سیب، هلو و مشک فضایی آرامش‌بخش و دلنشین ایجاد می‌کند.",
+      "details": {
+        "brand": "نَفَس (Nafas)",
+        "origin": "Iran",
+        "gender": "unisex"
+      },
+      "howToUse": "درپوش چوبی را باز کرده و در آینه خودرو آویزان کنید.",
+      "Warning": "دور از دسترس کودکان و تابش مستقیم آفتاب نگه دارید.",
+      "isActive": true,
+      "variants": [
+        {
+          "title": "10ml",
+          "sku": "NFS-CAR-013",
+          "volume": "10ml",
+          "price": 250000,
+          "discount": 10,
+          "stock": 15,
+          "isDefault": true,
+          "isActive": true
+        }
+      ],
+      "categoryIds": [
+        3,
+        7
+      ]
+    },
+    {
+      "title": "آرامشِ شب",
+      "shortDescription": "بابونه، اسطوخودوس و وانیل",
+      "description": "محصول آرامشِ شب از مجموعه رایحه‌های طبیعت نَفَس، با ترکیبی از بابونه، اسطوخودوس و وانیل فضایی آرامش‌بخش و دلنشین ایجاد می‌کند.",
+      "details": {
+        "brand": "نَفَس (Nafas)",
+        "origin": "Iran",
+        "gender": "unisex"
+      },
+      "howToUse": "در فضای اتاق یا روی پارچه اسپری کنید.",
+      "Warning": "دور از دسترس کودکان و تابش مستقیم آفتاب نگه دارید.",
+      "isActive": true,
+      "variants": [
+        {
+          "title": "100ml",
+          "sku": "NFS-SPR-014",
+          "volume": "100ml",
+          "price": 395000,
+          "discount": 0,
+          "stock": 15,
+          "isDefault": true,
+          "isActive": true
+        }
+      ],
+      "categoryIds": [
+        4,
+        2,
+        7
+      ]
+    },
+    {
+      "title": "طلوعِ مرکبات",
+      "shortDescription": "پرتقال خونی، گریپ‌فروت و ریحان",
+      "description": "محصول طلوعِ مرکبات از مجموعه رایحه‌های طبیعت نَفَس، با ترکیبی از پرتقال خونی، گریپ‌فروت و ریحان فضایی آرامش‌بخش و دلنشین ایجاد می‌کند.",
+      "details": {
+        "brand": "نَفَس (Nafas)",
+        "origin": "Iran",
+        "gender": "unisex"
+      },
+      "howToUse": "چوب‌ها را در بطری بگذارید. برای شروع ۳ تا ۴ چوب کافی است؛ هر هفته آن‌ها را برگردانید.",
+      "Warning": "دور از دسترس کودکان و تابش مستقیم آفتاب نگه دارید.",
+      "isActive": true,
+      "variants": [
+        {
+          "title": "200ml",
+          "sku": "NFS-DIF-015",
+          "volume": "200ml",
+          "price": 830000,
+          "discount": 0,
+          "stock": 15,
+          "isDefault": true,
+          "isActive": true
+        }
+      ],
+      "categoryIds": [
+        5,
+        2,
+        6
+      ]
+    },
+    {
+      "title": "چوبِ سوخته",
+      "shortDescription": "چوب گایاک، چرم و دود ملایم",
+      "description": "محصول چوبِ سوخته از مجموعه رایحه‌های طبیعت نَفَس، با ترکیبی از چوب گایاک، چرم و دود ملایم فضایی آرامش‌بخش و دلنشین ایجاد می‌کند.",
+      "details": {
+        "brand": "نَفَس (Nafas)",
+        "origin": "Iran",
+        "gender": "unisex"
+      },
+      "howToUse": "چوب‌ها را در بطری بگذارید. برای شروع ۳ تا ۴ چوب کافی است؛ هر هفته آن‌ها را برگردانید.",
+      "Warning": "دور از دسترس کودکان و تابش مستقیم آفتاب نگه دارید.",
+      "isActive": true,
+      "variants": [
+        {
+          "title": "200ml",
+          "sku": "NFS-DIF-016",
+          "volume": "200ml",
+          "price": 950000,
+          "discount": 10,
+          "stock": 15,
+          "isDefault": true,
+          "isActive": true
+        }
+      ],
+      "categoryIds": [
+        5,
+        2,
+        8
+      ]
+    },
+    {
+      "title": "یاسِ سفید",
+      "shortDescription": "یاسمن، مگنولیا و چوب کشمیر",
+      "description": "محصول یاسِ سفید از مجموعه رایحه‌های طبیعت نَفَس، با ترکیبی از یاسمن، مگنولیا و چوب کشمیر فضایی آرامش‌بخش و دلنشین ایجاد می‌کند.",
+      "details": {
+        "brand": "نَفَس (Nafas)",
+        "origin": "Iran",
+        "gender": "unisex"
+      },
+      "howToUse": "درپوش چوبی را باز کرده و در آینه خودرو آویزان کنید.",
+      "Warning": "دور از دسترس کودکان و تابش مستقیم آفتاب نگه دارید.",
+      "isActive": true,
+      "variants": [
+        {
+          "title": "10ml",
+          "sku": "NFS-CAR-017",
+          "volume": "10ml",
+          "price": 280000,
+          "discount": 0,
+          "stock": 15,
+          "isDefault": true,
+          "isActive": true
+        }
+      ],
+      "categoryIds": [
+        3,
+        7
+      ]
+    },
+    {
+      "title": "اکالیپتوس و نعناع",
+      "shortDescription": "اکالیپتوس خنک، نعناع فلفلی و رزماری",
+      "description": "محصول اکالیپتوس و نعناع از مجموعه رایحه‌های طبیعت نَفَس، با ترکیبی از اکالیپتوس خنک، نعناع فلفلی و رزماری فضایی آرامش‌بخش و دلنشین ایجاد می‌کند.",
+      "details": {
+        "brand": "نَفَس (Nafas)",
+        "origin": "Iran",
+        "gender": "unisex"
+      },
+      "howToUse": "در فضای اتاق یا روی پارچه اسپری کنید.",
+      "Warning": "دور از دسترس کودکان و تابش مستقیم آفتاب نگه دارید.",
+      "isActive": true,
+      "variants": [
+        {
+          "title": "100ml",
+          "sku": "NFS-SPR-018",
+          "volume": "100ml",
+          "price": 370000,
+          "discount": 0,
+          "stock": 15,
+          "isDefault": true,
+          "isActive": true
+        }
+      ],
+      "categoryIds": [
+        4,
+        2,
+        6
+      ]
+    },
+    {
+      "title": "عنبر و زعفران",
+      "shortDescription": "زعفران، عنبر و گل رز",
+      "description": "محصول عنبر و زعفران از مجموعه رایحه‌های طبیعت نَفَس، با ترکیبی از زعفران، عنبر و گل رز فضایی آرامش‌بخش و دلنشین ایجاد می‌کند.",
+      "details": {
+        "brand": "نَفَس (Nafas)",
+        "origin": "Iran",
+        "gender": "unisex"
+      },
+      "howToUse": "چوب‌ها را در بطری بگذارید. برای شروع ۳ تا ۴ چوب کافی است؛ هر هفته آن‌ها را برگردانید.",
+      "Warning": "دور از دسترس کودکان و تابش مستقیم آفتاب نگه دارید.",
+      "isActive": true,
+      "variants": [
+        {
+          "title": "200ml",
+          "sku": "NFS-DIF-019",
+          "volume": "200ml",
+          "price": 960000,
+          "discount": 10,
+          "stock": 15,
+          "isDefault": true,
+          "isActive": true
+        }
+      ],
+      "categoryIds": [
+        5,
+        2,
+        8
+      ]
+    },
+    {
+      "title": "بویِ باران",
+      "shortDescription": "خاک باران‌خورده، خزه و زنبق",
+      "description": "محصول بویِ باران از مجموعه رایحه‌های طبیعت نَفَس، با ترکیبی از خاک باران‌خورده، خزه و زنبق فضایی آرامش‌بخش و دلنشین ایجاد می‌کند.",
+      "details": {
+        "brand": "نَفَس (Nafas)",
+        "origin": "Iran",
+        "gender": "unisex"
+      },
+      "howToUse": "در فضای اتاق یا روی پارچه اسپری کنید.",
+      "Warning": "دور از دسترس کودکان و تابش مستقیم آفتاب نگه دارید.",
+      "isActive": true,
+      "variants": [
+        {
+          "title": "100ml",
+          "sku": "NFS-SPR-020",
+          "volume": "100ml",
+          "price": 430000,
+          "discount": 0,
+          "stock": 15,
+          "isDefault": true,
+          "isActive": true
+        }
+      ],
+      "categoryIds": [
+        4,
+        2,
+        6
+      ]
+    },
+    {
+      "title": "وانیلِ ماداگاسکار",
+      "shortDescription": "وانیل خالص، تونکا و دارچین",
+      "description": "محصول وانیلِ ماداگاسکار از مجموعه رایحه‌های طبیعت نَفَس، با ترکیبی از وانیل خالص، تونکا و دارچین فضایی آرامش‌بخش و دلنشین ایجاد می‌کند.",
+      "details": {
+        "brand": "نَفَس (Nafas)",
+        "origin": "Iran",
+        "gender": "unisex"
+      },
+      "howToUse": "چوب‌ها را در بطری بگذارید. برای شروع ۳ تا ۴ چوب کافی است؛ هر هفته آن‌ها را برگردانید.",
+      "Warning": "دور از دسترس کودکان و تابش مستقیم آفتاب نگه دارید.",
+      "isActive": true,
+      "variants": [
+        {
+          "title": "200ml",
+          "sku": "NFS-DIF-021",
+          "volume": "200ml",
+          "price": 870000,
+          "discount": 0,
+          "stock": 15,
+          "isDefault": true,
+          "isActive": true
+        }
+      ],
+      "categoryIds": [
+        5,
+        2,
+        8
+      ]
+    },
+    {
+      "title": "باغچه لیمو",
+      "shortDescription": "لیمو ترش، برگ لیمو و بهارنارنج",
+      "description": "محصول باغچه لیمو از مجموعه رایحه‌های طبیعت نَفَس، با ترکیبی از لیمو ترش، برگ لیمو و بهارنارنج فضایی آرامش‌بخش و دلنشین ایجاد می‌کند.",
+      "details": {
+        "brand": "نَفَس (Nafas)",
+        "origin": "Iran",
+        "gender": "unisex"
+      },
+      "howToUse": "درپوش چوبی را باز کرده و در آینه خودرو آویزان کنید.",
+      "Warning": "دور از دسترس کودکان و تابش مستقیم آفتاب نگه دارید.",
+      "isActive": true,
+      "variants": [
+        {
+          "title": "10ml",
+          "sku": "NFS-CAR-022",
+          "volume": "10ml",
+          "price": 265000,
+          "discount": 10,
+          "stock": 15,
+          "isDefault": true,
+          "isActive": true
+        }
+      ],
+      "categoryIds": [
+        3,
+        6
+      ]
+    },
+    {
+      "title": "ارکیده سیاه",
+      "shortDescription": "ارکیده، آلو سیاه و نعناع هندی",
+      "description": "محصول ارکیده سیاه از مجموعه رایحه‌های طبیعت نَفَس، با ترکیبی از ارکیده، آلو سیاه و نعناع هندی فضایی آرامش‌بخش و دلنشین ایجاد می‌کند.",
+      "details": {
+        "brand": "نَفَس (Nafas)",
+        "origin": "Iran",
+        "gender": "unisex"
+      },
+      "howToUse": "چوب‌ها را در بطری بگذارید. برای شروع ۳ تا ۴ چوب کافی است؛ هر هفته آن‌ها را برگردانید.",
+      "Warning": "دور از دسترس کودکان و تابش مستقیم آفتاب نگه دارید.",
+      "isActive": true,
+      "variants": [
+        {
+          "title": "200ml",
+          "sku": "NFS-DIF-023",
+          "volume": "200ml",
+          "price": 910000,
+          "discount": 0,
+          "stock": 15,
+          "isDefault": true,
+          "isActive": true
+        }
+      ],
+      "categoryIds": [
+        5,
+        2,
+        7
+      ]
+    },
+    {
+      "title": "چوبِ سرو",
+      "shortDescription": "سرو کوهی، کاج و خزه بلوط",
+      "description": "محصول چوبِ سرو از مجموعه رایحه‌های طبیعت نَفَس، با ترکیبی از سرو کوهی، کاج و خزه بلوط فضایی آرامش‌بخش و دلنشین ایجاد می‌کند.",
+      "details": {
+        "brand": "نَفَس (Nafas)",
+        "origin": "Iran",
+        "gender": "unisex"
+      },
+      "howToUse": "در فضای اتاق یا روی پارچه اسپری کنید.",
+      "Warning": "دور از دسترس کودکان و تابش مستقیم آفتاب نگه دارید.",
+      "isActive": true,
+      "variants": [
+        {
+          "title": "100ml",
+          "sku": "NFS-SPR-024",
+          "volume": "100ml",
+          "price": 400000,
+          "discount": 0,
+          "stock": 15,
+          "isDefault": true,
+          "isActive": true
+        }
+      ],
+      "categoryIds": [
+        4,
+        2,
+        8
+      ]
+    },
+    {
+      "title": "نرگسِ شیراز",
+      "shortDescription": "گل نرگس، بهارنارنج و مشک",
+      "description": "محصول نرگسِ شیراز از مجموعه رایحه‌های طبیعت نَفَس، با ترکیبی از گل نرگس، بهارنارنج و مشک فضایی آرامش‌بخش و دلنشین ایجاد می‌کند.",
+      "details": {
+        "brand": "نَفَس (Nafas)",
+        "origin": "Iran",
+        "gender": "unisex"
+      },
+      "howToUse": "چوب‌ها را در بطری بگذارید. برای شروع ۳ تا ۴ چوب کافی است؛ هر هفته آن‌ها را برگردانید.",
+      "Warning": "دور از دسترس کودکان و تابش مستقیم آفتاب نگه دارید.",
+      "isActive": true,
+      "variants": [
+        {
+          "title": "200ml",
+          "sku": "NFS-DIF-025",
+          "volume": "200ml",
+          "price": 890000,
+          "discount": 10,
+          "stock": 15,
+          "isDefault": true,
+          "isActive": true
+        }
+      ],
+      "categoryIds": [
+        5,
+        2,
+        7
+      ]
+    },
+    {
+      "title": "سکوتِ جنگل (نسخه ویژه)",
+      "shortDescription": "ترکیبی آرام از سدر، خزه و چوب صندل",
+      "description": "محصول سکوتِ جنگل (نسخه ویژه) از مجموعه رایحه‌های طبیعت نَفَس، با ترکیبی از ترکیبی آرام از سدر، خزه و چوب صندل فضایی آرامش‌بخش و دلنشین ایجاد می‌کند.",
+      "details": {
+        "brand": "نَفَس (Nafas)",
+        "origin": "Iran",
+        "gender": "unisex"
+      },
+      "howToUse": "چوب‌ها را در بطری بگذارید. برای شروع ۳ تا ۴ چوب کافی است؛ هر هفته آن‌ها را برگردانید.",
+      "Warning": "دور از دسترس کودکان و تابش مستقیم آفتاب نگه دارید.",
+      "isActive": true,
+      "variants": [
+        {
+          "title": "200ml",
+          "sku": "NFS-DIF-026",
+          "volume": "200ml",
+          "price": 1023499,
+          "discount": 0,
+          "stock": 15,
+          "isDefault": true,
+          "isActive": true
+        }
+      ],
+      "categoryIds": [
+        5,
+        2,
+        6
+      ]
+    },
+    {
+      "title": "صبحِ نارنج (نسخه ویژه)",
+      "shortDescription": "بهارنارنج، ترنج و مشک سفید",
+      "description": "محصول صبحِ نارنج (نسخه ویژه) از مجموعه رایحه‌های طبیعت نَفَس، با ترکیبی از بهارنارنج، ترنج و مشک سفید فضایی آرامش‌بخش و دلنشین ایجاد می‌کند.",
+      "details": {
+        "brand": "نَفَس (Nafas)",
+        "origin": "Iran",
+        "gender": "unisex"
+      },
+      "howToUse": "در فضای اتاق یا روی پارچه اسپری کنید.",
+      "Warning": "دور از دسترس کودکان و تابش مستقیم آفتاب نگه دارید.",
+      "isActive": true,
+      "variants": [
+        {
+          "title": "100ml",
+          "sku": "NFS-SPR-027",
+          "volume": "100ml",
+          "price": 448499,
+          "discount": 0,
+          "stock": 15,
+          "isDefault": true,
+          "isActive": true
+        }
+      ],
+      "categoryIds": [
+        4,
+        2,
+        6
+      ]
+    },
+    {
+      "title": "راهِ سبز (نسخه ویژه)",
+      "shortDescription": "سرو، لیمو و رزماری تازه",
+      "description": "محصول راهِ سبز (نسخه ویژه) از مجموعه رایحه‌های طبیعت نَفَس، با ترکیبی از سرو، لیمو و رزماری تازه فضایی آرامش‌بخش و دلنشین ایجاد می‌کند.",
+      "details": {
+        "brand": "نَفَس (Nafas)",
+        "origin": "Iran",
+        "gender": "unisex"
+      },
+      "howToUse": "درپوش چوبی را باز کرده و در آینه خودرو آویزان کنید.",
+      "Warning": "دور از دسترس کودکان و تابش مستقیم آفتاب نگه دارید.",
+      "isActive": true,
+      "variants": [
+        {
+          "title": "10ml",
+          "sku": "NFS-CAR-028",
+          "volume": "10ml",
+          "price": 310500,
+          "discount": 10,
+          "stock": 15,
+          "isDefault": true,
+          "isActive": true
+        }
+      ],
+      "categoryIds": [
+        3,
+        6
+      ]
+    },
+    {
+      "title": "عصرِ انجیر (نسخه ویژه)",
+      "shortDescription": "انجیر، چای سفید و کهربا",
+      "description": "محصول عصرِ انجیر (نسخه ویژه) از مجموعه رایحه‌های طبیعت نَفَس، با ترکیبی از انجیر، چای سفید و کهربا فضایی آرامش‌بخش و دلنشین ایجاد می‌کند.",
+      "details": {
+        "brand": "نَفَس (Nafas)",
+        "origin": "Iran",
+        "gender": "unisex"
+      },
+      "howToUse": "چوب‌ها را در بطری بگذارید. برای شروع ۳ تا ۴ چوب کافی است؛ هر هفته آن‌ها را برگردانید.",
+      "Warning": "دور از دسترس کودکان و تابش مستقیم آفتاب نگه دارید.",
+      "isActive": true,
+      "variants": [
+        {
+          "title": "200ml",
+          "sku": "NFS-DIF-029",
+          "volume": "200ml",
+          "price": 965999,
+          "discount": 0,
+          "stock": 15,
+          "isDefault": true,
+          "isActive": true
+        }
+      ],
+      "categoryIds": [
+        5,
+        2,
+        8
+      ]
+    },
+    {
+      "title": "بارانِ بهار (نسخه ویژه)",
+      "shortDescription": "گل یاس، برگ سبز و مشک",
+      "description": "محصول بارانِ بهار (نسخه ویژه) از مجموعه رایحه‌های طبیعت نَفَس، با ترکیبی از گل یاس، برگ سبز و مشک فضایی آرامش‌بخش و دلنشین ایجاد می‌کند.",
+      "details": {
+        "brand": "نَفَس (Nafas)",
+        "origin": "Iran",
+        "gender": "unisex"
+      },
+      "howToUse": "در فضای اتاق یا روی پارچه اسپری کنید.",
+      "Warning": "دور از دسترس کودکان و تابش مستقیم آفتاب نگه دارید.",
+      "isActive": true,
+      "variants": [
+        {
+          "title": "100ml",
+          "sku": "NFS-SPR-030",
+          "volume": "100ml",
+          "price": 471499,
+          "discount": 0,
+          "stock": 15,
+          "isDefault": true,
+          "isActive": true
+        }
+      ],
+      "categoryIds": [
+        4,
+        2,
+        7
+      ]
+    },
+    {
+      "title": "شبِ کوهستان (نسخه ویژه)",
+      "shortDescription": "چوب سدر، وتیور و فلفل سیاه",
+      "description": "محصول شبِ کوهستان (نسخه ویژه) از مجموعه رایحه‌های طبیعت نَفَس، با ترکیبی از چوب سدر، وتیور و فلفل سیاه فضایی آرامش‌بخش و دلنشین ایجاد می‌کند.",
+      "details": {
+        "brand": "نَفَس (Nafas)",
+        "origin": "Iran",
+        "gender": "unisex"
+      },
+      "howToUse": "چوب‌ها را در بطری بگذارید. برای شروع ۳ تا ۴ چوب کافی است؛ هر هفته آن‌ها را برگردانید.",
+      "Warning": "دور از دسترس کودکان و تابش مستقیم آفتاب نگه دارید.",
+      "isActive": true,
+      "variants": [
+        {
+          "title": "200ml",
+          "sku": "NFS-DIF-031",
+          "volume": "200ml",
+          "price": 1058000,
+          "discount": 10,
+          "stock": 15,
+          "isDefault": true,
+          "isActive": true
+        }
+      ],
+      "categoryIds": [
+        5,
+        2,
+        8
+      ]
+    },
+    {
+      "title": "نسیمِ دریا (نسخه ویژه)",
+      "shortDescription": "نمک دریا، لیمو ترش و مریم‌گلی",
+      "description": "محصول نسیمِ دریا (نسخه ویژه) از مجموعه رایحه‌های طبیعت نَفَس، با ترکیبی از نمک دریا، لیمو ترش و مریم‌گلی فضایی آرامش‌بخش و دلنشین ایجاد می‌کند.",
+      "details": {
+        "brand": "نَفَس (Nafas)",
+        "origin": "Iran",
+        "gender": "unisex"
+      },
+      "howToUse": "درپوش چوبی را باز کرده و در آینه خودرو آویزان کنید.",
+      "Warning": "دور از دسترس کودکان و تابش مستقیم آفتاب نگه دارید.",
+      "isActive": true,
+      "variants": [
+        {
+          "title": "10ml",
+          "sku": "NFS-CAR-032",
+          "volume": "10ml",
+          "price": 299000,
+          "discount": 0,
+          "stock": 15,
+          "isDefault": true,
+          "isActive": true
+        }
+      ],
+      "categoryIds": [
+        3,
+        6
+      ]
+    },
+    {
+      "title": "باغِ رز (نسخه ویژه)",
+      "shortDescription": "رز دمشقی، صدتومانی و وانیل ملایم",
+      "description": "محصول باغِ رز (نسخه ویژه) از مجموعه رایحه‌های طبیعت نَفَس، با ترکیبی از رز دمشقی، صدتومانی و وانیل ملایم فضایی آرامش‌بخش و دلنشین ایجاد می‌کند.",
+      "details": {
+        "brand": "نَفَس (Nafas)",
+        "origin": "Iran",
+        "gender": "unisex"
+      },
+      "howToUse": "چوب‌ها را در بطری بگذارید. برای شروع ۳ تا ۴ چوب کافی است؛ هر هفته آن‌ها را برگردانید.",
+      "Warning": "دور از دسترس کودکان و تابش مستقیم آفتاب نگه دارید.",
+      "isActive": true,
+      "variants": [
+        {
+          "title": "200ml",
+          "sku": "NFS-DIF-033",
+          "volume": "200ml",
+          "price": 1011999,
+          "discount": 0,
+          "stock": 15,
+          "isDefault": true,
+          "isActive": true
+        }
+      ],
+      "categoryIds": [
+        5,
+        2,
+        7
+      ]
+    },
+    {
+      "title": "قهوه و وانیل (نسخه ویژه)",
+      "shortDescription": "دانه قهوه بو داده، وانیل و کارامل",
+      "description": "محصول قهوه و وانیل (نسخه ویژه) از مجموعه رایحه‌های طبیعت نَفَس، با ترکیبی از دانه قهوه بو داده، وانیل و کارامل فضایی آرامش‌بخش و دلنشین ایجاد می‌کند.",
+      "details": {
+        "brand": "نَفَس (Nafas)",
+        "origin": "Iran",
+        "gender": "unisex"
+      },
+      "howToUse": "در فضای اتاق یا روی پارچه اسپری کنید.",
+      "Warning": "دور از دسترس کودکان و تابش مستقیم آفتاب نگه دارید.",
+      "isActive": true,
+      "variants": [
+        {
+          "title": "100ml",
+          "sku": "NFS-SPR-034",
+          "volume": "100ml",
+          "price": 482999,
+          "discount": 10,
+          "stock": 15,
+          "isDefault": true,
+          "isActive": true
+        }
+      ],
+      "categoryIds": [
+        4,
+        2,
+        8
+      ]
+    },
+    {
+      "title": "برگِ چای (نسخه ویژه)",
+      "shortDescription": "چای سبز، نعناع و لیمو",
+      "description": "محصول برگِ چای (نسخه ویژه) از مجموعه رایحه‌های طبیعت نَفَس، با ترکیبی از چای سبز، نعناع و لیمو فضایی آرامش‌بخش و دلنشین ایجاد می‌کند.",
+      "details": {
+        "brand": "نَفَس (Nafas)",
+        "origin": "Iran",
+        "gender": "unisex"
+      },
+      "howToUse": "چوب‌ها را در بطری بگذارید. برای شروع ۳ تا ۴ چوب کافی است؛ هر هفته آن‌ها را برگردانید.",
+      "Warning": "دور از دسترس کودکان و تابش مستقیم آفتاب نگه دارید.",
+      "isActive": true,
+      "variants": [
+        {
+          "title": "200ml",
+          "sku": "NFS-DIF-035",
+          "volume": "200ml",
+          "price": 977499,
+          "discount": 0,
+          "stock": 15,
+          "isDefault": true,
+          "isActive": true
+        }
+      ],
+      "categoryIds": [
+        5,
+        2,
+        6
+      ]
+    },
+    {
+      "title": "مهِ صبحگاهی (نسخه ویژه)",
+      "shortDescription": "اسطوخودوس، اکالیپتوس و چوب سفید",
+      "description": "محصول مهِ صبحگاهی (نسخه ویژه) از مجموعه رایحه‌های طبیعت نَفَس، با ترکیبی از اسطوخودوس، اکالیپتوس و چوب سفید فضایی آرامش‌بخش و دلنشین ایجاد می‌کند.",
+      "details": {
+        "brand": "نَفَس (Nafas)",
+        "origin": "Iran",
+        "gender": "unisex"
+      },
+      "howToUse": "در فضای اتاق یا روی پارچه اسپری کنید.",
+      "Warning": "دور از دسترس کودکان و تابش مستقیم آفتاب نگه دارید.",
+      "isActive": true,
+      "variants": [
+        {
+          "title": "100ml",
+          "sku": "NFS-SPR-036",
+          "volume": "100ml",
+          "price": 436999,
+          "discount": 0,
+          "stock": 15,
+          "isDefault": true,
+          "isActive": true
+        }
+      ],
+      "categoryIds": [
+        4,
+        2,
+        6
+      ]
+    },
+    {
+      "title": "عودِ اصیل (نسخه ویژه)",
+      "shortDescription": "عود، عنبر و چوب صندل",
+      "description": "محصول عودِ اصیل (نسخه ویژه) از مجموعه رایحه‌های طبیعت نَفَس، با ترکیبی از عود، عنبر و چوب صندل فضایی آرامش‌بخش و دلنشین ایجاد می‌کند.",
+      "details": {
+        "brand": "نَفَس (Nafas)",
+        "origin": "Iran",
+        "gender": "unisex"
+      },
+      "howToUse": "چوب‌ها را در بطری بگذارید. برای شروع ۳ تا ۴ چوب کافی است؛ هر هفته آن‌ها را برگردانید.",
+      "Warning": "دور از دسترس کودکان و تابش مستقیم آفتاب نگه دارید.",
+      "isActive": true,
+      "variants": [
+        {
+          "title": "200ml",
+          "sku": "NFS-DIF-037",
+          "volume": "200ml",
+          "price": 1127000,
+          "discount": 10,
+          "stock": 15,
+          "isDefault": true,
+          "isActive": true
+        }
+      ],
+      "categoryIds": [
+        5,
+        2,
+        8
+      ]
+    },
+    {
+      "title": "شکوفه سیب (نسخه ویژه)",
+      "shortDescription": "شکوفه سیب، هلو و مشک",
+      "description": "محصول شکوفه سیب (نسخه ویژه) از مجموعه رایحه‌های طبیعت نَفَس، با ترکیبی از شکوفه سیب، هلو و مشک فضایی آرامش‌بخش و دلنشین ایجاد می‌کند.",
+      "details": {
+        "brand": "نَفَس (Nafas)",
+        "origin": "Iran",
+        "gender": "unisex"
+      },
+      "howToUse": "درپوش چوبی را باز کرده و در آینه خودرو آویزان کنید.",
+      "Warning": "دور از دسترس کودکان و تابش مستقیم آفتاب نگه دارید.",
+      "isActive": true,
+      "variants": [
+        {
+          "title": "10ml",
+          "sku": "NFS-CAR-038",
+          "volume": "10ml",
+          "price": 287500,
+          "discount": 0,
+          "stock": 15,
+          "isDefault": true,
+          "isActive": true
+        }
+      ],
+      "categoryIds": [
+        3,
+        7
+      ]
+    },
+    {
+      "title": "آرامشِ شب (نسخه ویژه)",
+      "shortDescription": "بابونه، اسطوخودوس و وانیل",
+      "description": "محصول آرامشِ شب (نسخه ویژه) از مجموعه رایحه‌های طبیعت نَفَس، با ترکیبی از بابونه، اسطوخودوس و وانیل فضایی آرامش‌بخش و دلنشین ایجاد می‌کند.",
+      "details": {
+        "brand": "نَفَس (Nafas)",
+        "origin": "Iran",
+        "gender": "unisex"
+      },
+      "howToUse": "در فضای اتاق یا روی پارچه اسپری کنید.",
+      "Warning": "دور از دسترس کودکان و تابش مستقیم آفتاب نگه دارید.",
+      "isActive": true,
+      "variants": [
+        {
+          "title": "100ml",
+          "sku": "NFS-SPR-039",
+          "volume": "100ml",
+          "price": 454249,
+          "discount": 0,
+          "stock": 15,
+          "isDefault": true,
+          "isActive": true
+        }
+      ],
+      "categoryIds": [
+        4,
+        2,
+        7
+      ]
+    },
+    {
+      "title": "طلوعِ مرکبات (نسخه ویژه)",
+      "shortDescription": "پرتقال خونی، گریپ‌فروت و ریحان",
+      "description": "محصول طلوعِ مرکبات (نسخه ویژه) از مجموعه رایحه‌های طبیعت نَفَس، با ترکیبی از پرتقال خونی، گریپ‌فروت و ریحان فضایی آرامش‌بخش و دلنشین ایجاد می‌کند.",
+      "details": {
+        "brand": "نَفَس (Nafas)",
+        "origin": "Iran",
+        "gender": "unisex"
+      },
+      "howToUse": "چوب‌ها را در بطری بگذارید. برای شروع ۳ تا ۴ چوب کافی است؛ هر هفته آن‌ها را برگردانید.",
+      "Warning": "دور از دسترس کودکان و تابش مستقیم آفتاب نگه دارید.",
+      "isActive": true,
+      "variants": [
+        {
+          "title": "200ml",
+          "sku": "NFS-DIF-040",
+          "volume": "200ml",
+          "price": 954499,
+          "discount": 10,
+          "stock": 15,
+          "isDefault": true,
+          "isActive": true
+        }
+      ],
+      "categoryIds": [
+        5,
+        2,
+        6
+      ]
+    },
+    {
+      "title": "چوبِ سوخته (نسخه ویژه)",
+      "shortDescription": "چوب گایاک، چرم و دود ملایم",
+      "description": "محصول چوبِ سوخته (نسخه ویژه) از مجموعه رایحه‌های طبیعت نَفَس، با ترکیبی از چوب گایاک، چرم و دود ملایم فضایی آرامش‌بخش و دلنشین ایجاد می‌کند.",
+      "details": {
+        "brand": "نَفَس (Nafas)",
+        "origin": "Iran",
+        "gender": "unisex"
+      },
+      "howToUse": "چوب‌ها را در بطری بگذارید. برای شروع ۳ تا ۴ چوب کافی است؛ هر هفته آن‌ها را برگردانید.",
+      "Warning": "دور از دسترس کودکان و تابش مستقیم آفتاب نگه دارید.",
+      "isActive": true,
+      "variants": [
+        {
+          "title": "200ml",
+          "sku": "NFS-DIF-041",
+          "volume": "200ml",
+          "price": 1092500,
+          "discount": 0,
+          "stock": 15,
+          "isDefault": true,
+          "isActive": true
+        }
+      ],
+      "categoryIds": [
+        5,
+        2,
+        8
+      ]
+    },
+    {
+      "title": "یاسِ سفید (نسخه ویژه)",
+      "shortDescription": "یاسمن، مگنولیا و چوب کشمیر",
+      "description": "محصول یاسِ سفید (نسخه ویژه) از مجموعه رایحه‌های طبیعت نَفَس، با ترکیبی از یاسمن، مگنولیا و چوب کشمیر فضایی آرامش‌بخش و دلنشین ایجاد می‌کند.",
+      "details": {
+        "brand": "نَفَس (Nafas)",
+        "origin": "Iran",
+        "gender": "unisex"
+      },
+      "howToUse": "درپوش چوبی را باز کرده و در آینه خودرو آویزان کنید.",
+      "Warning": "دور از دسترس کودکان و تابش مستقیم آفتاب نگه دارید.",
+      "isActive": true,
+      "variants": [
+        {
+          "title": "10ml",
+          "sku": "NFS-CAR-042",
+          "volume": "10ml",
+          "price": 322000,
+          "discount": 0,
+          "stock": 15,
+          "isDefault": true,
+          "isActive": true
+        }
+      ],
+      "categoryIds": [
+        3,
+        7
+      ]
+    },
+    {
+      "title": "اکالیپتوس و نعناع (نسخه ویژه)",
+      "shortDescription": "اکالیپتوس خنک، نعناع فلفلی و رزماری",
+      "description": "محصول اکالیپتوس و نعناع (نسخه ویژه) از مجموعه رایحه‌های طبیعت نَفَس، با ترکیبی از اکالیپتوس خنک، نعناع فلفلی و رزماری فضایی آرامش‌بخش و دلنشین ایجاد می‌کند.",
+      "details": {
+        "brand": "نَفَس (Nafas)",
+        "origin": "Iran",
+        "gender": "unisex"
+      },
+      "howToUse": "در فضای اتاق یا روی پارچه اسپری کنید.",
+      "Warning": "دور از دسترس کودکان و تابش مستقیم آفتاب نگه دارید.",
+      "isActive": true,
+      "variants": [
+        {
+          "title": "100ml",
+          "sku": "NFS-SPR-043",
+          "volume": "100ml",
+          "price": 425499,
+          "discount": 10,
+          "stock": 15,
+          "isDefault": true,
+          "isActive": true
+        }
+      ],
+      "categoryIds": [
+        4,
+        2,
+        6
+      ]
+    },
+    {
+      "title": "عنبر و زعفران (نسخه ویژه)",
+      "shortDescription": "زعفران، عنبر و گل رز",
+      "description": "محصول عنبر و زعفران (نسخه ویژه) از مجموعه رایحه‌های طبیعت نَفَس، با ترکیبی از زعفران، عنبر و گل رز فضایی آرامش‌بخش و دلنشین ایجاد می‌کند.",
+      "details": {
+        "brand": "نَفَس (Nafas)",
+        "origin": "Iran",
+        "gender": "unisex"
+      },
+      "howToUse": "چوب‌ها را در بطری بگذارید. برای شروع ۳ تا ۴ چوب کافی است؛ هر هفته آن‌ها را برگردانید.",
+      "Warning": "دور از دسترس کودکان و تابش مستقیم آفتاب نگه دارید.",
+      "isActive": true,
+      "variants": [
+        {
+          "title": "200ml",
+          "sku": "NFS-DIF-044",
+          "volume": "200ml",
+          "price": 1104000,
+          "discount": 0,
+          "stock": 15,
+          "isDefault": true,
+          "isActive": true
+        }
+      ],
+      "categoryIds": [
+        5,
+        2,
+        8
+      ]
+    },
+    {
+      "title": "بویِ باران (نسخه ویژه)",
+      "shortDescription": "خاک باران‌خورده، خزه و زنبق",
+      "description": "محصول بویِ باران (نسخه ویژه) از مجموعه رایحه‌های طبیعت نَفَس، با ترکیبی از خاک باران‌خورده، خزه و زنبق فضایی آرامش‌بخش و دلنشین ایجاد می‌کند.",
+      "details": {
+        "brand": "نَفَس (Nafas)",
+        "origin": "Iran",
+        "gender": "unisex"
+      },
+      "howToUse": "در فضای اتاق یا روی پارچه اسپری کنید.",
+      "Warning": "دور از دسترس کودکان و تابش مستقیم آفتاب نگه دارید.",
+      "isActive": true,
+      "variants": [
+        {
+          "title": "100ml",
+          "sku": "NFS-SPR-045",
+          "volume": "100ml",
+          "price": 494499,
+          "discount": 0,
+          "stock": 15,
+          "isDefault": true,
+          "isActive": true
+        }
+      ],
+      "categoryIds": [
+        4,
+        2,
+        6
+      ]
+    },
+    {
+      "title": "وانیلِ ماداگاسکار (نسخه ویژه)",
+      "shortDescription": "وانیل خالص، تونکا و دارچین",
+      "description": "محصول وانیلِ ماداگاسکار (نسخه ویژه) از مجموعه رایحه‌های طبیعت نَفَس، با ترکیبی از وانیل خالص، تونکا و دارچین فضایی آرامش‌بخش و دلنشین ایجاد می‌کند.",
+      "details": {
+        "brand": "نَفَس (Nafas)",
+        "origin": "Iran",
+        "gender": "unisex"
+      },
+      "howToUse": "چوب‌ها را در بطری بگذارید. برای شروع ۳ تا ۴ چوب کافی است؛ هر هفته آن‌ها را برگردانید.",
+      "Warning": "دور از دسترس کودکان و تابش مستقیم آفتاب نگه دارید.",
+      "isActive": true,
+      "variants": [
+        {
+          "title": "200ml",
+          "sku": "NFS-DIF-046",
+          "volume": "200ml",
+          "price": 1000499,
+          "discount": 10,
+          "stock": 15,
+          "isDefault": true,
+          "isActive": true
+        }
+      ],
+      "categoryIds": [
+        5,
+        2,
+        8
+      ]
+    },
+    {
+      "title": "باغچه لیمو (نسخه ویژه)",
+      "shortDescription": "لیمو ترش، برگ لیمو و بهارنارنج",
+      "description": "محصول باغچه لیمو (نسخه ویژه) از مجموعه رایحه‌های طبیعت نَفَس، با ترکیبی از لیمو ترش، برگ لیمو و بهارنارنج فضایی آرامش‌بخش و دلنشین ایجاد می‌کند.",
+      "details": {
+        "brand": "نَفَس (Nafas)",
+        "origin": "Iran",
+        "gender": "unisex"
+      },
+      "howToUse": "درپوش چوبی را باز کرده و در آینه خودرو آویزان کنید.",
+      "Warning": "دور از دسترس کودکان و تابش مستقیم آفتاب نگه دارید.",
+      "isActive": true,
+      "variants": [
+        {
+          "title": "10ml",
+          "sku": "NFS-CAR-047",
+          "volume": "10ml",
+          "price": 304750,
+          "discount": 0,
+          "stock": 15,
+          "isDefault": true,
+          "isActive": true
+        }
+      ],
+      "categoryIds": [
+        3,
+        6
+      ]
+    },
+    {
+      "title": "ارکیده سیاه (نسخه ویژه)",
+      "shortDescription": "ارکیده، آلو سیاه و نعناع هندی",
+      "description": "محصول ارکیده سیاه (نسخه ویژه) از مجموعه رایحه‌های طبیعت نَفَس، با ترکیبی از ارکیده، آلو سیاه و نعناع هندی فضایی آرامش‌بخش و دلنشین ایجاد می‌کند.",
+      "details": {
+        "brand": "نَفَس (Nafas)",
+        "origin": "Iran",
+        "gender": "unisex"
+      },
+      "howToUse": "چوب‌ها را در بطری بگذارید. برای شروع ۳ تا ۴ چوب کافی است؛ هر هفته آن‌ها را برگردانید.",
+      "Warning": "دور از دسترس کودکان و تابش مستقیم آفتاب نگه دارید.",
+      "isActive": true,
+      "variants": [
+        {
+          "title": "200ml",
+          "sku": "NFS-DIF-048",
+          "volume": "200ml",
+          "price": 1046499,
+          "discount": 0,
+          "stock": 15,
+          "isDefault": true,
+          "isActive": true
+        }
+      ],
+      "categoryIds": [
+        5,
+        2,
+        7
+      ]
+    },
+    {
+      "title": "چوبِ سرو (نسخه ویژه)",
+      "shortDescription": "سرو کوهی، کاج و خزه بلوط",
+      "description": "محصول چوبِ سرو (نسخه ویژه) از مجموعه رایحه‌های طبیعت نَفَس، با ترکیبی از سرو کوهی، کاج و خزه بلوط فضایی آرامش‌بخش و دلنشین ایجاد می‌کند.",
+      "details": {
+        "brand": "نَفَس (Nafas)",
+        "origin": "Iran",
+        "gender": "unisex"
+      },
+      "howToUse": "در فضای اتاق یا روی پارچه اسپری کنید.",
+      "Warning": "دور از دسترس کودکان و تابش مستقیم آفتاب نگه دارید.",
+      "isActive": true,
+      "variants": [
+        {
+          "title": "100ml",
+          "sku": "NFS-SPR-049",
+          "volume": "100ml",
+          "price": 459999,
+          "discount": 10,
+          "stock": 15,
+          "isDefault": true,
+          "isActive": true
+        }
+      ],
+      "categoryIds": [
+        4,
+        2,
+        8
+      ]
+    },
+    {
+      "title": "نرگسِ شیراز (نسخه ویژه)",
+      "shortDescription": "گل نرگس، بهارنارنج و مشک",
+      "description": "محصول نرگسِ شیراز (نسخه ویژه) از مجموعه رایحه‌های طبیعت نَفَس، با ترکیبی از گل نرگس، بهارنارنج و مشک فضایی آرامش‌بخش و دلنشین ایجاد می‌کند.",
+      "details": {
+        "brand": "نَفَس (Nafas)",
+        "origin": "Iran",
+        "gender": "unisex"
+      },
+      "howToUse": "چوب‌ها را در بطری بگذارید. برای شروع ۳ تا ۴ چوب کافی است؛ هر هفته آن‌ها را برگردانید.",
+      "Warning": "دور از دسترس کودکان و تابش مستقیم آفتاب نگه دارید.",
+      "isActive": true,
+      "variants": [
+        {
+          "title": "200ml",
+          "sku": "NFS-DIF-050",
+          "volume": "200ml",
+          "price": 1023499,
+          "discount": 0,
+          "stock": 15,
+          "isDefault": true,
+          "isActive": true
+        }
+      ],
+      "categoryIds": [
+        5,
+        2,
+        7
+      ]
+    }
+  ]

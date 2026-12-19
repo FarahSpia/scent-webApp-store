@@ -1,6 +1,6 @@
 import type { Response } from "@/src/common/types/api.type"
 
-interface variants {
+ interface variants {
      id:string,
      title:string,
      price:string,
@@ -9,7 +9,59 @@ interface variants {
      isDefault:boolean
 }
 
-interface image{
+interface variantDetail {
+     id:string,
+     productId:string,
+     title:string,
+     sku:string,
+     volume:string,
+     price:number,
+     discount:number,
+     stock:number,
+     isDefault:boolean,
+     isActive:boolean,
+     createdAt:string,
+     updatedAt:string
+}
+
+interface category {
+      id:string,
+      title:string,
+      slug:string,
+      imageUrl:string | null
+}
+interface categoryList {
+     productId:string,
+     categoryId:string,
+     category:category
+}
+
+export interface productDetail { 
+     id:string,
+     title:string,
+     slug:string,
+     shortDescription:string,
+     description:string,
+     details:{
+          brand:string,
+          gender:"male" | "female"
+          origin: string
+     },
+     howToUse:string,
+     Warning:string,
+     rateAvg:number,
+     rateCount:number,
+     isActive:boolean,
+     createdAt:string,
+     updatedAt:string,
+     comments:unknown,
+     variants:variantDetail[],
+     images:image[],
+     category:categoryList[]
+
+}
+
+export interface image{
      id:string,
      url:string,
      alt:string,
@@ -44,3 +96,4 @@ interface meta{
 }
 
 export type product_list = Response<productList[]>;
+export type product_detail = Response<productDetail>;

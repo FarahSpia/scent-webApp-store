@@ -1,5 +1,5 @@
 import Verification from "@/src/features/auth/components/loginVerification";
-import PIZA from "@/src/common/assets/icons/PIZA.png"
+import PIZA from "@/src/assets/icons/PIZA.png"
 import Image from "next/image"
 import { Suspense } from "react";
 
