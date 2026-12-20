@@ -4,14 +4,14 @@ import Profile from "@/src/assets/icons/Landing/profile.svg";
 
 const TopHeader = () => {
   return (
-    <section className="w-[1400px] min-h-20 border-b-1 border-light-border flex items-center justify-between ">
-      <h2 className="text-light-gray">فروشگاه رایحه‌های طبیعت</h2>
-      <div className="flex items-center justify-center flex-col gap-1">
-        <h1 className="text-dark-background text-5xl">نَفَس</h1>
-        <p className="text-light-gray text-[12px]">رایحه، به رسم طبیعت</p>
+    <div className="grid min-h-20 grid-cols-[minmax(0,1fr)_auto] items-center gap-3 border-b border-light-border py-3 md:grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)]">
+      <p className="hidden text-sm text-light-gray md:block">فروشگاه رایحه‌های طبیعت</p>
+      <div className="flex min-w-0 flex-col items-start gap-1 md:items-center">
+        <p className="text-3xl text-dark-background md:text-5xl">نَفَس</p>
+        <p className="text-xs text-light-gray">رایحه، به رسم طبیعت</p>
       </div>
-      <div className="w-[320px] h-14.5 flex items-center justify-end flex-row">
-        <div className="cursor-pointer ml-2">
+      <div className="flex items-center gap-2 justify-self-end">
+        <div>
           <Image
             src={Profile}
             alt="حساب کاربری"
@@ -20,8 +20,8 @@ const TopHeader = () => {
             height={20}
           />
         </div>
-        <div className="bg-light-gray w-0.5 h-8" />
-        <div className="cursor-pointer">
+        <div aria-hidden="true" className="h-6 w-px bg-light-gray sm:h-8" />
+        <div>
           <Image
             src={Basket}
             alt="سبد خرید"
@@ -31,7 +31,7 @@ const TopHeader = () => {
           />
         </div>
       </div>
-    </section>
+    </div>
   );
 };
 

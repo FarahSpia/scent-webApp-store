@@ -1,13 +1,15 @@
-import DownHeader from "./DownHeader"
-import TopHeader from "./TopHeader"
+import DownHeader from "./DownHeader";
+import TopHeader from "./TopHeader";
 
 const Header = () => {
   return (
-    <main className="w-full min-h-[160px] bg-light-background flex justify-center items-center flex-col">
-        <TopHeader/>
-        <DownHeader/>
-    </main>
-  )
-}
+    <header dir="rtl" className="w-full bg-light-background">
+      <div className="mx-auto w-full max-w-[1400px] px-4 sm:px-6 lg:px-8">
+        <TopHeader />
+        <DownHeader />
+      </div>
+    </header>
+  );
+};
 
-export default Header
+export default Header;
