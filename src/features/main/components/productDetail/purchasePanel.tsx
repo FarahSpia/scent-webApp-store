@@ -4,7 +4,11 @@ import type { productDetail } from "../../types/product.type";
 
 type variant = productDetail["variants"][number];
 
-const finalPrice = (v:variant) => Math.max(v.price - (v.discount ?? 0), 0);
+const finalPrice = (v: variant) => {
+  const discount = v.discount ?? 0;
+  if (discount <= 0) return v.price;
+  return Math.max(Math.round(v.price * (1 - discount / 100)), 0);
+};
 
 export default function PurchasePanel({variants}:{variants:variant[]}) {
 

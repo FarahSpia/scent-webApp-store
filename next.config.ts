@@ -17,7 +17,7 @@ const nextConfig: NextConfig = {
     return [
       {
         source: "/api/:path*",
-        destination: "http://scentbackend-mvkjoe-9413f8-185-8-175-197.sslip.io/:path*",
+        destination: "https://my-first-project-scentbackend-ilf1nb-03f6a5-195-26-26-138.sslip.io/:path*",
       },
     ];
   },

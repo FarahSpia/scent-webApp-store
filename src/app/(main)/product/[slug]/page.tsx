@@ -47,7 +47,7 @@ async function ProductContent({ params }: Props) {
           <Gallery images={product.images ?? []} title={product.title} />
         </div>
 
-        <div className="flex flex-col gap-6 lg:col-start-2 lg:row-span-2 lg:row-start-1">
+        <div className="flex flex-col gap-6 lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:sticky lg:top-[88px] lg:self-start">
           <ProductInfo product={product} />
           <hr className="border-light-border" />
           <PurchasePanel variants={product.variants ?? []} />
@@ -58,12 +58,12 @@ async function ProductContent({ params }: Props) {
           <ProductAccordions product={product} />
           <ProductReviews comments={product.comments ?? []} productId={product.id} slug={decodedSlug} />
         </div>
+      </div>
 
-        <div className="lg:col-span-2">
-          <Suspense fallback={null}>
-            <RelatedProducts currentSlug={product.slug} />
-          </Suspense>
-        </div>
+      <div className="mt-10">
+        <Suspense fallback={null}>
+          <RelatedProducts currentSlug={product.slug} />
+        </Suspense>
       </div>
     </>
   );

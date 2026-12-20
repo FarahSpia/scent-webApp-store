@@ -46,6 +46,12 @@ export interface commentItem {
      updatedAt:string
 }
 
+export interface productNotes {
+     top?: string[],
+     middle?: string[],
+     base?: string[]
+}
+
 export interface productDetail { 
      id:string,
      title:string,
@@ -54,9 +60,13 @@ export interface productDetail {
      description:string,
      details:{
           brand:string,
-          gender:"male" | "female"
+          gender:"male" | "female" | "unisex",
           origin: string,
-          notes?: string[]
+          scentFamily?: string,
+          intensity?: string,
+          longevity?: string,
+          recommendedSpaces?: string[],
+          notes?: productNotes | string[]
      },
      howToUse:string,
      Warning:string,
