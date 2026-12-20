@@ -36,6 +36,16 @@ interface categoryList {
      category:category
 }
 
+export interface commentItem {
+     id:string,
+     rate:number,
+     content:string,
+     like:number,
+     dislike:number,
+     createdAt:string,
+     updatedAt:string
+}
+
 export interface productDetail { 
      id:string,
      title:string,
@@ -45,7 +55,8 @@ export interface productDetail {
      details:{
           brand:string,
           gender:"male" | "female"
-          origin: string
+          origin: string,
+          notes?: string[]
      },
      howToUse:string,
      Warning:string,
@@ -54,10 +65,10 @@ export interface productDetail {
      isActive:boolean,
      createdAt:string,
      updatedAt:string,
-     comments:unknown,
+     comments:commentItem[],
      variants:variantDetail[],
      images:image[],
-     category:categoryList[]
+     categories:categoryList[]
 
 }
 
@@ -70,6 +81,7 @@ export interface image{
      isMain:boolean,
      createdAt:string
 }
+
 
 
 export interface productList {

@@ -1,75 +1,66 @@
 "use client"
 import Image from "next/image";
+import { useState } from "react";
 import type { image } from "../../types/product.type";
 import PlaceHolder from "@/src/assets/images/image_placeHolder.webp";
-import { useState } from "react";
 
+export default function Gallery({images,title}:{images:image[],title:string}) {
 
-export default function Gallery({images}:{images:image[]}) {
-  
-  const defaultImage = 4;
+  const sorted = [...images].sort((a, b) => Number(b.isMain) - Number(a.isMain) || a.sortOrder - b.sortOrder);
+  const [active,setActive] = useState<number>(0);
+  const [isFavorite,setIsFavorite] = useState<boolean>(false);
 
-  const main = images.find(m => m.isMain = true);
-  const isMain = main?.url ?? PlaceHolder;
- 
-  const thumbs = images.slice(1, defaultImage);
-  const moreCount = images.length - defaultImage;
-  const allthumbs = images.slice(defaultImage,images.length);
-
-   const [show,setShow] = useState<boolean>(false);
+  const current = sorted[active];
 
   return (
-    <div className="w-full flex flex-col gap-4">
-    
-      <div className="rounded-2xl overflow-hidden border">
+    <div className="w-full flex flex-col gap-3">
+
+      <div className="relative w-full aspect-[9/9] max-md:aspect-square overflow-hidden rounded-[20px] bg-light-surface-muted">
         <Image
-          loading="eager"
-          src={isMain}
-          alt={main?.alt ?? "main"}
-          width={400}
-          height={300}
-          className="w-full h-[300px] object-cover"
-           
+          priority
+          src={current?.url ?? PlaceHolder}
+          alt={current?.alt || title}
+          fill
+          sizes="(max-width: 768px) 100vw, 50vw"
+          className="object-cover"
         />
+
+        <button
+          type="button"
+          onClick={() => setIsFavorite((prev) => !prev)}
+          aria-label={isFavorite ? "حذف از علاقه‌مندی‌ها" : "افزودن به علاقه‌مندی‌ها"}
+          className="absolute top-4 left-4 flex h-10 w-10 items-center justify-center rounded-full bg-light-surface/90 shadow-sm transition-transform hover:scale-105"
+        >
+          <svg viewBox="0 0 24 24" fill={isFavorite ? "currentColor" : "none"} stroke="currentColor" strokeWidth={1.75}
+            className={`h-5 w-5 ${isFavorite ? "text-light-error" : "text-light-foreground"}`}>
+            <path strokeLinecap="round" strokeLinejoin="round"
+              d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z" />
+          </svg>
+        </button>
       </div>
 
-      <div className="grid grid-cols-3 gap-4">
-        {thumbs.map((src, idx) => (
-          <div key={idx} className="rounded-xl overflow-hidden">
-            <Image
-            loading="lazy"
-              src={src?.url ?? PlaceHolder}
-              alt={src.alt}
-              width={300}
-              height={100}
-              className="w-full h-[100px]  object-cover"
-            />
-            
-          </div>
-        ))}
-
-        
-         {show && allthumbs.map((src, idx) => (
-          <div key={idx} className="rounded-xl overflow-hidden">
-            <Image
-             loading="lazy"
-              src={src?.url}
-              alt={src.alt}
-              width={300}
-              height={100}
-              className="w-full h-[100px] object-cover"
-            />
-            
-          </div>
-        ))}
-       
-       { moreCount > 0 &&
-        <div className={`flex items-center justify-center h-[115px]  border rounded-xl text-gray-600`}>
-          <button className="w-full h-full text-center" onClick={()=>setShow(!show)}>{`${ !show ? `+${moreCount} عکس های دیگر` : "نمایش کمتر"}`}</button>
+      {sorted.length > 1 && (
+        <div className="flex gap-3 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+          {sorted.map((img, idx) => (
+            <button
+              key={img.id}
+              type="button"
+              onClick={() => setActive(idx)}
+              aria-label={`تصویر ${(idx + 1).toLocaleString("fa-IR")}`}
+              aria-current={idx === active}
+              className={`relative h-[72px] w-[72px] shrink-0 overflow-hidden rounded-[14px] border-2 bg-light-surface-muted transition-colors ${idx === active ? "border-light-foreground" : "border-transparent"}`}
+            >
+              <Image
+                src={img.url}
+                alt={img.alt || title}
+                fill
+                sizes="72px"
+                className="object-cover"
+              />
+            </button>
+          ))}
         </div>
-         }
-
-      </div>
+      )}
     </div>
   );
 }
