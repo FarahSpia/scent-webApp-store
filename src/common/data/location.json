@@ -1,0 +1,26 @@
+{
+  "provinces": [
+    { "name": "گلستان", "isActive": true },
+    { "name": "مازندران", "isActive": true },
+    { "name": "گیلان", "isActive": true },
+    { "name": "تهران", "isActive": true },
+    { "name": "فارس", "isActive": true }
+  ],
+  "cities": [
+    { "name": "گرگان", "provinceId": 1, "isActive": true },
+    { "name": "گنبد کاووس", "provinceId": 1, "isActive": true },
+    { "name": "علی‌آباد کتول", "provinceId": 1, "isActive": true },
+    { "name": "ساری", "provinceId": 2, "isActive": true },
+    { "name": "بابل", "provinceId": 2, "isActive": true },
+    { "name": "آمل", "provinceId": 2, "isActive": true },
+    { "name": "رشت", "provinceId": 3, "isActive": true },
+    { "name": "انزلی", "provinceId": 3, "isActive": true },
+    { "name": "لاهیجان", "provinceId": 3, "isActive": true },
+    { "name": "تهران", "provinceId": 4, "isActive": true },
+    { "name": "شهریار", "provinceId": 4, "isActive": true },
+    { "name": "دماوند", "provinceId": 4, "isActive": true },
+    { "name": "شیراز", "provinceId": 5, "isActive": true },
+    { "name": "مرودشت", "provinceId": 5, "isActive": true },
+    { "name": "کازرون", "provinceId": 5, "isActive": true }
+  ]
+}

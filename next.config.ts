@@ -17,7 +17,7 @@ const nextConfig: NextConfig = {
     return [
       {
         source: "/api/:path*",
-        destination: "https://scent-store-backend.onrender.com/:path*",
+        destination: "https://my-first-project-scentbackend-ilf1nb-03f6a5-195-26-26-138.sslip.io/:path*",
       },
     ];
   },
@@ -30,8 +30,8 @@ const nextConfig: NextConfig = {
      remotePatterns: [
        {
          protocol: "https",
-         hostname: "scent-store-backend.onrender.com",
-         pathname: "/uploads/**",
+         hostname: "s3.ir-central1.arvanstorage.ir",
+         pathname: "/scent-image/**",
        },
      ],
    },
