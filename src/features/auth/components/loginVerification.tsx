@@ -3,10 +3,10 @@
 //components
 import SubmitButton from "@/src/common/ui/buttons/SubmitBt";
 import VerifyInput from "@/src/features/auth/ui/verifyInput"
+import ApiToast from "@/src/common/components/apiToast";
 import { useAuthStore } from "@/src/common/lib/store/authStore";
 import {redirect,useSearchParams } from "next/navigation";
-import {useState,useActionState,useEffect} from "react";
-import { toast } from "sonner";
+import {useState,useActionState} from "react";
 
 //util/service
 
@@ -74,15 +74,6 @@ export default function Verification() {
 
      const [state,formAction] = useActionState(login_verification,action);
 
-     useEffect(()=>{
-        if(!state.success && state.status) toast.error(state.message || "خطایی در سرور رخ داده است");
-     },[state])
-      //  console.log("pending :",pending,"state :",state);
-//    useEffect(()=>{
-//             console.log("response",state)
-//              if(state?.status) toast_errorHandling(Number(state.status));
-//        },[state])
-
        if(state.success){
            redirect("/home")
        }
@@ -94,7 +85,7 @@ export default function Verification() {
     
     return(
        <>
-
+        <ApiToast state={state} showOnSuccess={false} />
         <form action={formAction} className="flex flex-col gap-5 w-full ">
             
             

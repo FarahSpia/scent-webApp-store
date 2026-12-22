@@ -1,24 +1,27 @@
 "use client"
-import { useActionState, useEffect, useState } from "react";
-import { toast } from "sonner";
+import { useActionState, useState } from "react";
+import ApiToast from "@/src/common/components/apiToast";
 import SubmitBt from "@/src/common/ui/buttons/SubmitBt";
 import { create_comment, type comment_action } from "../../service/comment.service";
 
 const initial: comment_action = { success: false };
+
+const COMMENT_STATUS_MESSAGES = {
+  401: "برای ثبت دیدگاه ابتدا وارد شوید",
+};
 
 export default function CommentForm({productId,slug}:{productId:string,slug:string}) {
 
   const [state, action] = useActionState(create_comment, initial);
   const [rate, setRate] = useState<number>(0);
 
-  useEffect(() => {
-    if (state.status === undefined) return;
-    if (state.success) toast.success(state.message || "دیدگاه شما ثبت شد");
-    else toast.error(state.status === 401 ? "برای ثبت دیدگاه ابتدا وارد شوید" : state.message || "خطایی در سرور رخ داده است");
-  }, [state]);
-
   return (
     <form action={action} className="flex flex-col gap-3 rounded-[16px] border border-border-subtle bg-surface p-5">
+      <ApiToast
+        state={state}
+        successMessage="دیدگاه شما ثبت شد"
+        statusMessages={COMMENT_STATUS_MESSAGES}
+      />
       <input type="hidden" name="productId" value={productId} />
       <input type="hidden" name="slug" value={slug} />
       <input type="hidden" name="rate" value={rate || ""} />
