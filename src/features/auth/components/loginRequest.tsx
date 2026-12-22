@@ -41,7 +41,7 @@ export default function LoginRequest () {
          label="شماره موبایل" />
 
        
-          <SubmitButton subLabel="ارسال کد تایید"   />
+          <SubmitButton subLabel="ارسال کد تایید" btColor="green"  />
 
      
         </form>

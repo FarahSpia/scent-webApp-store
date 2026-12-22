@@ -26,10 +26,10 @@ export default function ProductNotes({ notes }: { notes?: productNotes | string[
         {items.map((item) => (
           <li
             key={item.label}
-            className="flex flex-col gap-1 rounded-[16px] border border-light-border bg-light-surface px-4 py-3 max-md:flex-row max-md:items-center max-md:gap-3"
+            className="flex flex-col gap-1 rounded-[16px] border border-border-subtle bg-surface-subtle px-4 py-3 max-md:flex-row max-md:items-center max-md:gap-3"
           >
-            <span className="text-sm font-bold">{item.label}</span>
-            <span className="text-xs text-light-muted-foreground">{item.value}</span>
+            <span className="text-sm font-bold text-ink">{item.label}</span>
+            <span className="text-xs text-ink-secondary">{item.value}</span>
           </li>
         ))}
       </ul>

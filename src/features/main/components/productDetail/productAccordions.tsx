@@ -3,13 +3,13 @@ import type { productDetail } from "../../types/product.type";
 // native <details>: accordion without any client js
 function Item({title,children,open}:{title:string,children:React.ReactNode,open?:boolean}) {
   return (
-    <details open={open} className="group border-b border-light-border py-4 first:pt-0">
-      <summary className="flex cursor-pointer list-none items-center justify-between text-base font-bold [&::-webkit-details-marker]:hidden">
+    <details open={open} className="group border-b border-border-subtle py-4 first:pt-0">
+      <summary className="flex cursor-pointer list-none items-center justify-between text-base font-bold text-ink [&::-webkit-details-marker]:hidden">
         {title}
         <span aria-hidden className="text-xl leading-none group-open:hidden">+</span>
         <span aria-hidden className="hidden text-xl leading-none group-open:inline">−</span>
       </summary>
-      <div className="mt-3 flex flex-col gap-2 text-sm leading-7 text-light-muted-foreground">
+      <div className="mt-3 flex flex-col gap-2 text-sm leading-7 text-ink-secondary">
         {children}
       </div>
     </details>

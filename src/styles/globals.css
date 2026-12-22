@@ -5,82 +5,126 @@
   src: url(../assets/fonts/Vazirmatn-Medium.ttf);
 }
 
-@theme inline {
-  /* Light */
-  --color-light-background: var(--light-background);
-  --color-light-foreground: var(--light-foreground);
-  --color-light-surface: var(--light-surface);
-  --color-light-surface-muted: var(--light-surface-muted);
-  --color-light-border: var(--light-border);
-  --color-light-primary: var(--light-primary);
-  --color-light-primary-foreground: var(--light-primary-foreground);
-  --color-light-secondary: var(--light-secondary);
-  --color-light-secondary-foreground: var(--light-secondary-foreground);
-  --color-light-accent: var(--light-accent);
-  --color-light-accent-foreground: var(--light-accent-foreground);
-  --color-light-muted: var(--light-muted);
-  --color-light-muted-foreground: var(--light-muted-foreground);
-  --color-light-success: var(--light-success);
-  --color-light-warning: var(--light-warning);
-  --color-light-error: var(--light-error);
+/* Enables `dark:` utilities when `.dark` or `[data-theme="dark"]` is on an ancestor (like <html>) */
+@custom-variant dark (&:where(.dark, .dark *, [data-theme="dark"], [data-theme="dark"] *));
 
-  /* Dark */
-  --color-dark-background: var(--dark-background);
-  --color-dark-foreground: var(--dark-foreground);
-  --color-dark-surface: var(--dark-surface);
-  --color-dark-surface-muted: var(--dark-surface-muted);
-  --color-dark-border: var(--dark-border);
-  --color-dark-primary: var(--dark-primary);
-  --color-dark-primary-foreground: var(--dark-primary-foreground);
-  --color-dark-secondary: var(--dark-secondary);
-  --color-dark-secondary-foreground: var(--dark-secondary-foreground);
-  --color-dark-accent: var(--dark-accent);
-  --color-dark-accent-foreground: var(--dark-accent-foreground);
-  --color-dark-muted: var(--dark-muted);
-  --color-dark-muted-foreground: var(--dark-muted-foreground);
-  --color-dark-success: var(--dark-success);
-  --color-dark-warning: var(--dark-warning);
-  --color-dark-error: var(--dark-error);
+@theme inline {
+  /* Backgrounds & Surfaces */
+  --color-page: var(--bg-page);
+  --color-surface: var(--bg-surface);
+  --color-surface-subtle: var(--bg-surface-subtle);
+  --color-surface-warm: var(--bg-surface-warm);
+  --color-elevated: var(--bg-elevated);
+  --color-overlay-dark: var(--bg-overlay-dark);
+
+  /* Text */
+  --color-ink: var(--text-primary);
+  --color-ink-secondary: var(--text-secondary);
+  --color-ink-muted: var(--text-muted);
+  --color-ink-inverse: var(--text-inverse);
+
+  /* Borders */
+  --color-border-subtle: var(--border-subtle);
+  --color-border-default: var(--border-default);
+  --color-border-strong: var(--border-strong);
+
+  /* Brand & Accents */
+  --color-primary: var(--accent-primary);
+  --color-primary-hover: var(--accent-primary-hover);
+  --color-botanical: var(--accent-botanical);
+  --color-botanical-hover: var(--accent-botanical-hover);
+  --color-botanical-soft: var(--accent-botanical-soft);
+  --color-warm: var(--accent-warm);
+  --color-warm-soft: var(--accent-warm-soft);
+
+  /* Status */
+  --color-success: var(--status-success);
+  --color-success-bg: var(--status-success-bg);
+  --color-warning: var(--status-warning);
+  --color-warning-bg: var(--status-warning-bg);
+  --color-danger: var(--status-danger);
+  --color-danger-bg: var(--status-danger-bg);
+
+  /* Shadows */
+  --shadow-card: var(--shadow-card);
 }
 
 :root {
-  --light-background: #faf9f6;
-  --light-foreground: #24221e;
-  --light-surface: #ffffff;
-  --light-surface-muted: #f2f0eb;
-  --light-border: #e8e4dc;
-  --light-primary: #596344;
-  --light-primary-foreground: #ffffff;
-  --light-secondary: #eee8dc;
-  --light-secondary-foreground: #403b32;
-  --light-accent: #a67c52;
-  --light-accent-foreground: #ffffff;
-  --light-muted: #f2f0eb;
-  --light-muted-foreground: #77736b;
-  --light-success: #53745a;
-  --light-warning: #b17a36;
-  --light-error: #a94f45;
+  --bg-page: #ffffff;
+  --bg-surface: #ffffff;
+  --bg-surface-subtle: #f8f8f7;
+  --bg-surface-warm: #f4f1ec;
+  --bg-elevated: #ffffff;
+  --bg-overlay-dark: #111211;
 
-  --dark-background: #171714;
-  --dark-foreground: #f4f1e9;
-  --dark-surface: #22221e;
-  --dark-surface-muted: #2b2a24;
-  --dark-border: #3a3931;
-  --dark-primary: #a9b28c;
-  --dark-primary-foreground: #202218;
-  --dark-secondary: #37352d;
-  --dark-secondary-foreground: #eee8dc;
-  --dark-accent: #c49a6c;
-  --dark-accent-foreground: #211b14;
-  --dark-muted: #2b2a24;
-  --dark-muted-foreground: #aaa69c;
-  --dark-success: #8fb394;
-  --dark-warning: #deb06b;
-  --dark-error: #e08b7f;
+  --text-primary: #141514;
+  --text-secondary: #5a5c59;
+  --text-muted: #888a86;
+  --text-inverse: #ffffff;
+
+  --border-subtle: #ececeb;
+  --border-default: #dcdcd9;
+  --border-strong: #141514;
+
+  --accent-primary: #141514;
+  --accent-primary-hover: #282a28;
+  --accent-botanical: #23422c;
+  --accent-botanical-hover: #1b3422;
+  --accent-botanical-soft: #eef3ef;
+  --accent-warm: #8c6a3f;
+  --accent-warm-soft: #f6f1e9;
+
+  --status-success: #23422c;
+  --status-success-bg: #eef3ef;
+  --status-warning: #8c6a3f;
+  --status-warning-bg: #f6f1e9;
+  --status-danger: #9e2a2b;
+  --status-danger-bg: #fdf2f2;
+
+  --shadow-card: 0 4px 20px rgba(20, 21, 20, 0.05);
 }
 
-body {
-  /* background: var(--background); */
-  /* color: var(--foreground); */
-  font-family: vazir;
+.dark,
+[data-theme="dark"] {
+  --bg-page: #0f100f;
+  --bg-surface: #151715;
+  --bg-surface-subtle: #1b1d1b;
+  --bg-surface-warm: #1e1c19;
+  --bg-elevated: #212421;
+  --bg-overlay-dark: #0a0b0a;
+
+  --text-primary: #f2f2ef;
+  --text-secondary: #b3b5b0;
+  --text-muted: #7c7f7a;
+  --text-inverse: #111211;
+
+  --border-subtle: #242724;
+  --border-default: #323632;
+  --border-strong: #f2f2ef;
+
+  --accent-primary: #f2f2ef;
+  --accent-primary-hover: #dcdcd7;
+  --accent-botanical: #4d825c;
+  --accent-botanical-hover: #5e966e;
+  --accent-botanical-soft: #18261c;
+  --accent-warm: #c59b63;
+  --accent-warm-soft: #262018;
+
+  --status-success: #589469;
+  --status-success-bg: #18261c;
+  --status-warning: #c59b63;
+  --status-warning-bg: #262018;
+  --status-danger: #e06c6d;
+  --status-danger-bg: #2b1718;
+
+  --shadow-card: 0 6px 24px rgba(0, 0, 0, 0.45);
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--bg-page);
+    color: var(--text-primary);
+    font-family: vazir;
+  }
 }

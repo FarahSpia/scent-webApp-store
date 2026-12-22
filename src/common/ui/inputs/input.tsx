@@ -13,7 +13,7 @@ export default function PasswordInput ({name,InputValueDefault,type,id,placeHold
 
     return (
         <div className=" relative w-full">
-        <label htmlFor={id ?? name} className="font-medium block mb-3 text-light-foreground">{label}</label>
+        <label htmlFor={id ?? name} className="font-medium block mb-3 text-ink">{label}</label>
         {/* controlled mode: show persian digits, submit english digits */}
         {setEmail && <input type="hidden" name={name} value={email ?? ""} />}
         <input
@@ -30,14 +30,14 @@ export default function PasswordInput ({name,InputValueDefault,type,id,placeHold
            aria-invalid={!!errors}
            aria-describedby={errors ? `${id ?? name}-error` : undefined}
            className= {`
-            border mb-2 w-full py-3 px-4 outline-none rounded-[12px] text-start bg-light-surface
-            text-light-foreground placeholder:text-light-muted-foreground transition-colors
-            focus:border-light-primary
-            ${errors ? "border-light-error" : "border-light-border"}
+            border mb-2 w-full py-3 px-4 outline-none rounded-[12px] text-start bg-surface
+            text-ink placeholder:text-ink-muted transition-colors
+            focus:border-border-strong
+            ${errors ? "border-danger" : "border-border-default"}
              bg-no-repeat bg-[position:98%_55%]`}
           />
 
-         {errors && <p id={`${id ?? name}-error`} role="alert" className="text-[13px] text-light-error">{errors}</p>}
+         {errors && <p id={`${id ?? name}-error`} role="alert" className="text-[13px] text-danger">{errors}</p>}
 
 
          {type === "password" &&

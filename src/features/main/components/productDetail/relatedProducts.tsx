@@ -12,8 +12,8 @@ export default async function RelatedProducts({currentSlug}:{currentSlug:string}
   return (
     <section className="flex flex-col gap-4">
       <div className="flex items-center justify-between">
-        <h2 className="text-xl font-bold">همراه‌های دلنشین</h2>
-        <Link href="/product" className="text-xs text-light-muted-foreground hover:text-light-foreground">مشاهده همه</Link>
+        <h2 className="text-xl font-bold text-ink">همراه‌های دلنشین</h2>
+        <Link href="/product" className="text-xs text-ink-muted transition-colors hover:text-ink">مشاهده همه</Link>
       </div>
       <ul className="grid grid-cols-4 gap-4 max-lg:grid-cols-2">
         {products.map((p) => (

@@ -27,10 +27,10 @@ export default function Cards({ data }: dataList) {
   return (
     <article
       dir="rtl"
-      className="group w-full h-full flex flex-col rounded-[20px] border border-[#eae6e0] bg-white p-2.5 transition-all duration-300 hover:border-[#d6cfc5] hover:shadow-[0_8px_24px_rgba(0,0,0,0.06)]"
+      className="group w-full h-full flex flex-col rounded-[20px] border border-border-subtle bg-surface p-2.5 transition-all duration-300 hover:border-border-default hover:shadow-card"
     >
       {/* Image container */}
-      <div className="relative w-full aspect-square overflow-hidden rounded-[15px] bg-[#f4f1ec]">
+      <div className="relative w-full aspect-square overflow-hidden rounded-[15px] bg-surface-warm">
         <Image
           unoptimized
           loading="eager"
@@ -46,7 +46,7 @@ export default function Cards({ data }: dataList) {
           type="button"
           onClick={() => setIsFavorite((prev) => !prev)}
           aria-label={isFavorite ? "حذف از علاقه‌مندی‌ها" : "افزودن به علاقه‌مندی‌ها"}
-          className="absolute top-3 left-3 flex h-9 w-9 items-center justify-center rounded-full bg-white/90 text-neutral-700 shadow-sm backdrop-blur-sm transition-all duration-200 hover:scale-105 hover:bg-white"
+          className="absolute top-3 left-3 flex h-9 w-9 items-center justify-center rounded-full bg-surface/90 text-ink shadow-sm backdrop-blur-sm transition-all duration-200 hover:scale-105 hover:bg-surface"
         >
           <svg
             xmlns="http://www.w3.org/2000/svg"
@@ -55,7 +55,7 @@ export default function Cards({ data }: dataList) {
             stroke="currentColor"
             strokeWidth={1.75}
             className={`h-[18px] w-[18px] transition-colors ${
-              isFavorite ? "text-rose-500" : "text-neutral-700"
+              isFavorite ? "text-danger" : "text-ink"
             }`}
           >
             <path
@@ -70,33 +70,33 @@ export default function Cards({ data }: dataList) {
       {/* Product info */}
       <div className="flex flex-1 flex-col px-1.5 pt-3.5 pb-1 text-right">
         {defaultVariant?.title ? (
-          <p className="text-[11px] font-medium text-neutral-400 line-clamp-1">
+          <p className="text-[11px] font-medium text-ink-muted line-clamp-1">
             {defaultVariant.title}
           </p>
         ) : null}
 
-        <h3 className="mt-1 text-[15px] font-bold text-neutral-900 line-clamp-1">
+        <h3 className="mt-1 text-[15px] font-bold text-ink line-clamp-1">
           {data.title}
         </h3>
 
         {data.shortDescription ? (
-          <p className="mt-0.5 text-xs text-neutral-500 line-clamp-1">
+          <p className="mt-0.5 text-xs text-ink-secondary line-clamp-1">
             {data.shortDescription}
           </p>
         ) : null}
 
         {/* Price */}
-        <div className="mt-3 flex items-baseline gap-1 text-neutral-900">
+        <div className="mt-3 flex items-baseline gap-1 text-ink">
           <span className="text-sm font-bold">{formattedPrice}</span>
           {formattedPrice ? (
-            <span className="text-[11px] font-medium text-neutral-500">تومان</span>
+            <span className="text-[11px] font-medium text-ink-secondary">تومان</span>
           ) : null}
         </div>
 
         {/* Add to cart button */}
         <button
           type="button"
-          className="mt-4 w-full flex items-center justify-center gap-1.5 rounded-full bg-[#f5f3ef] py-2.5 text-xs font-medium text-neutral-800 transition-colors duration-200 hover:bg-[#1c1b1a] hover:text-white active:scale-[0.98]"
+          className="mt-4 w-full flex items-center justify-center gap-1.5 rounded-full bg-surface-subtle py-2.5 text-xs font-medium text-ink transition-colors duration-200 hover:bg-primary hover:text-ink-inverse active:scale-[0.98]"
         >
           <span>افزودن به سبد</span>
           <span className="text-sm leading-none">+</span>

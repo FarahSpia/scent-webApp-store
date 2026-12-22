@@ -18,12 +18,12 @@ export default function CommentForm({productId,slug}:{productId:string,slug:stri
   }, [state]);
 
   return (
-    <form action={action} className="flex flex-col gap-3 rounded-[16px] border border-light-border bg-light-surface p-5">
+    <form action={action} className="flex flex-col gap-3 rounded-[16px] border border-border-subtle bg-surface p-5">
       <input type="hidden" name="productId" value={productId} />
       <input type="hidden" name="slug" value={slug} />
       <input type="hidden" name="rate" value={rate || ""} />
 
-      <p className="text-sm font-bold">دیدگاه خود را بنویسید</p>
+      <p className="text-sm font-bold text-ink">دیدگاه خود را بنویسید</p>
 
       <div role="radiogroup" aria-label="امتیاز" className="flex gap-1">
         {[1, 2, 3, 4, 5].map((n) => (
@@ -34,7 +34,7 @@ export default function CommentForm({productId,slug}:{productId:string,slug:stri
             aria-checked={rate === n}
             aria-label={`${n.toLocaleString("fa-IR")} ستاره`}
             onClick={() => setRate(n)}
-            className={`text-2xl leading-none ${n <= rate ? "text-light-warning" : "text-light-border"}`}
+            className={`text-2xl leading-none ${n <= rate ? "text-warm" : "text-border-default"}`}
           >
             ★
           </button>
@@ -45,7 +45,7 @@ export default function CommentForm({productId,slug}:{productId:string,slug:stri
         name="content"
         rows={4}
         placeholder="تجربهٔ خود را از این رایحه بنویسید..."
-        className="w-full resize-none rounded-[12px] border border-light-border bg-light-background p-3 text-sm outline-none focus:border-light-primary"
+        className="w-full resize-none rounded-[12px] border border-border-default bg-page p-3 text-sm text-ink placeholder:text-ink-muted outline-none focus:border-border-strong"
       />
 
       <SubmitBt subLabel="ثبت دیدگاه" />

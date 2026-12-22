@@ -9,9 +9,9 @@ const items = [
 
 export default function MobileNav() {
   return (
-    <nav aria-label="منوی موبایل" className="fixed inset-x-0 bottom-0 z-40 grid h-[64px] grid-cols-4 border-t border-light-border bg-light-surface md:hidden">
+    <nav aria-label="منوی موبایل" className="fixed inset-x-0 bottom-0 z-40 grid h-[64px] grid-cols-4 border-t border-border-subtle bg-surface md:hidden">
       {items.map((i) => (
-        <Link key={i.label} href={i.href} className="flex flex-col items-center justify-center gap-1 text-[11px] text-light-muted-foreground">
+        <Link key={i.label} href={i.href} className="flex flex-col items-center justify-center gap-1 text-[11px] text-ink-muted transition-colors hover:text-ink">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.6} strokeLinecap="round" strokeLinejoin="round" className="h-5 w-5">
             <path d={i.d} />
           </svg>

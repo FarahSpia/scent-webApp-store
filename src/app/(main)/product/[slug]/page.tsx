@@ -35,11 +35,11 @@ async function ProductContent({ params }: Props) {
 
   return (
     <>
-      <nav aria-label="مسیر" className="mb-4 flex items-center gap-2 text-xs text-light-muted-foreground">
-        <Link href="/home" className="hover:text-light-foreground">خانه</Link>
+      <nav aria-label="مسیر" className="mb-4 flex items-center gap-2 text-xs text-ink-muted">
+        <Link href="/home" className="transition-colors hover:text-ink">خانه</Link>
         <span>/</span>
         {firstCategory && (<><span>{firstCategory.title}</span><span>/</span></>)}
-        <span className="text-light-foreground">{product.title}</span>
+        <span className="text-ink">{product.title}</span>
       </nav>
 
       <div className="grid grid-cols-2 gap-x-10 gap-y-8 max-lg:grid-cols-1">
@@ -49,7 +49,7 @@ async function ProductContent({ params }: Props) {
 
         <div className="flex flex-col gap-6 lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:sticky lg:top-[88px] lg:self-start">
           <ProductInfo product={product} />
-          <hr className="border-light-border" />
+          <hr className="border-border-subtle" />
           <PurchasePanel variants={product.variants ?? []} />
           <ProductNotes notes={product.details?.notes} />
         </div>
