@@ -1,6 +1,6 @@
 import Header from "@/src/common/components/header";
 import MobileNav from "@/src/common/components/mobileNav";
-import Footer from "@/src/features/main/components/Landing/Footer/Footer";
+import Footer from "@/src/features/main/components/Footer/Footer";
 
 export default async function mainLayout({
   children,
