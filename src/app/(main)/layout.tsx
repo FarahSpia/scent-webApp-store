@@ -1,4 +1,5 @@
 import Header from "@/src/features/main/components/Landing/Header/Header";
+import Footer from "@/src/features/main/components/Landing/Footer/Footer";
 
 export default async function mainLayout({
   children,
@@ -8,8 +9,8 @@ export default async function mainLayout({
       <main className="mx-auto w-full max-w-[1540px] flex-1">
         <Header/>
         {children}
-        {/*Footer*/}
         </main>
+        <Footer />
     </div>
   );
 }
