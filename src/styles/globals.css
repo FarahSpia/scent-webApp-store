@@ -10,6 +10,7 @@
   --color-light-background: var(--light-background);
   --color-light-foreground: var(--light-foreground);
   --color-light-surface: var(--light-surface);
+  --color-light-gray: var(--light-gray);
   --color-light-surface-muted: var(--light-surface-muted);
   --color-light-border: var(--light-border);
   --color-light-primary: var(--light-primary);
@@ -60,6 +61,7 @@
   --light-success: #53745a;
   --light-warning: #b17a36;
   --light-error: #a94f45;
+  --light-gray:#60646C;
 
   --dark-background: #171714;
   --dark-foreground: #f4f1e9;
