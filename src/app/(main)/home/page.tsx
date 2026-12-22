@@ -26,7 +26,7 @@ export default function Home() {
  
   return (
     <>
-        <div>
+        {/* <div>
           <Logout/>
         </div>
         
@@ -52,7 +52,7 @@ export default function Home() {
            </Suspense>
 
 
-           </div>
+           </div> */}
          
      </>
   );
