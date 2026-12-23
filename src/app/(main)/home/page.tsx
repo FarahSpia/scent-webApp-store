@@ -6,6 +6,7 @@ import { getAccessToken } from '@/src/common/lib/services/authToken';
 import { getProductList, getUserProductList } from "@/src/features/main/service/product.service";
 import { Suspense } from "react";
 import Logout from '@/src/features/auth/components/logout';
+import HeroSection from '@/src/features/main/components/Landing/HeroSection/HeroSection';
 
 
 async function ProductList(){
@@ -26,6 +27,7 @@ export default function Home() {
  
   return (
     <>
+    <HeroSection/>
         {/* <div>
           <Logout/>
         </div>
