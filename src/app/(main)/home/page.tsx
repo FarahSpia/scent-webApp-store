@@ -7,6 +7,7 @@ import { getProductList, getUserProductList } from "@/src/features/main/service/
 import { Suspense } from "react";
 import Logout from '@/src/features/auth/components/logout';
 import HeroSection from '@/src/features/main/components/Landing/HeroSection/HeroSection';
+import CategorySection from '@/src/features/main/components/Landing/catgory/CategorySection';
 
 
 async function ProductList(){
@@ -28,6 +29,7 @@ export default function Home() {
   return (
     <>
     <HeroSection/>
+    <CategorySection/>
          {/* <div>
           <Logout/>
         </div>
