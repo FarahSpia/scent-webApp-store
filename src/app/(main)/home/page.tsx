@@ -28,7 +28,7 @@ export default function Home() {
   return (
     <>
     <HeroSection/>
-        {/* <div>
+         {/* <div>
           <Logout/>
         </div>
         
@@ -55,7 +55,7 @@ export default function Home() {
 
 
            </div>
-         
+          */}
      </>
   );
 }

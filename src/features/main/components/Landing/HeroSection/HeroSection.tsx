@@ -6,16 +6,16 @@ import type { HeroAction } from "./heroData";
 
 const actionClassName: Record<HeroAction["variant"], string> = {
   primary:
-    "bg-light-surface text-light-foreground hover:opacity-90 focus-visible:outline-light-surface",
+    "bg-surface text-ink hover:bg-surface-subtle focus-visible:outline-surface",
   outline:
-    "border border-light-background/50 text-light-background hover:bg-light-background/10 focus-visible:outline-light-background",
+    "border border-white/50 text-white hover:bg-white/10 focus-visible:outline-white",
 };
 
 const HeroSection = () => {
   return (
     <section dir="rtl" aria-labelledby="hero-title" className="w-full">
       <div className="mx-auto w-full max-w-[1600px] px-4 pt-4 sm:px-6 lg:px-8">
-        <div className="relative flex min-h-[560px] flex-col overflow-hidden rounded-[24px] bg-light-foreground text-light-background md:min-h-[620px]">
+        <div className="relative flex min-h-[560px] flex-col overflow-hidden rounded-[24px] bg-overlay-dark text-white md:min-h-[620px]">
           <Image
             src={HeroImage}
             alt={heroContent.imageAlt}
@@ -33,7 +33,7 @@ const HeroSection = () => {
 
           <div className="relative z-10 flex flex-1 items-center px-6 py-12 sm:px-10 md:px-14">
             <div className="max-w-xl">
-              <p className="text-sm text-light-background/80">
+              <p className="text-sm text-white/80">
                 {heroContent.eyebrow}
               </p>
 
@@ -48,7 +48,7 @@ const HeroSection = () => {
                 ))}
               </h1>
 
-              <p className="mt-5 max-w-md text-sm leading-7 text-light-background/80 md:text-base md:leading-8">
+              <p className="mt-5 max-w-md text-sm leading-7 text-white/80 md:text-base md:leading-8">
                 {heroContent.description}
               </p>
 
@@ -66,7 +66,7 @@ const HeroSection = () => {
             </div>
           </div>
 
-          <div className="relative z-10 mx-6 flex flex-col gap-2 border-t border-light-background/25 py-4 text-xs text-light-background/80 sm:mx-10 sm:flex-row sm:items-center sm:justify-between md:mx-14">
+          <div className="relative z-10 mx-6 flex flex-col gap-2 border-t border-white/25 py-4 text-xs text-white/80 sm:mx-10 sm:flex-row sm:items-center sm:justify-between md:mx-14">
             {heroContent.highlights.map((highlight) => (
               <p key={highlight}>{highlight}</p>
             ))}
