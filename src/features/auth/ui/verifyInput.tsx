@@ -91,13 +91,13 @@ export default function OtpInput({ length = 6, onComplete }: OtpInputProps) {
             value={toPersianDigits(digit)}
             onChange={(e) => handleChange(e, index)}
             onKeyDown={(e) => handleKeyDown(e, index)}
-            className="w-[56px] max-md:w-[44px] h-[56px] max-md:h-[44px] text-center text-xl bg-light-surface text-light-foreground border border-light-border focus:border-light-primary outline-none transition-colors rounded-[12px]"
+            className="w-[56px] max-md:w-[44px] h-[56px] max-md:h-[44px] text-center text-xl bg-surface text-ink border border-border-default focus:border-border-strong outline-none transition-colors rounded-[12px]"
           />
         ))}
       </div>
 
       <div className="w-full flex justify-start">
-      <div className=" bg-light-secondary text-light-secondary-foreground px-4 py-2 rounded-full text-sm flex gap-2 font-medium items-center">
+      <div className=" bg-warm-soft text-ink px-4 py-2 rounded-full text-sm flex gap-2 font-medium items-center">
         {/* {timeLeft !=0 && <Image alt='timer' src={Timer}/>} */}
         {timeLeft != 0 ? formatTime(timeLeft) : <button type="button" onClick={()=> window.location.reload()}>دریافت دوباره کد</button>}
       </div>

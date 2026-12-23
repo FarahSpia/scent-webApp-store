@@ -32,29 +32,29 @@ export default function Home() {
           <Logout/>
         </div>
         
-          <div className="w-full px-10 pt-5 flex flex-col items-center border">
-            <Suspense fallback={<div className="border">loading</div>}>
+          <div className="w-full px-10 pt-5 flex flex-col items-center border border-border-subtle">
+            <Suspense fallback={<div className="border border-border-subtle text-ink-muted">loading</div>}>
            <ProductList/>
            </Suspense>
 
-           <div className='w-full h-[200px] bg-[red] border'>
+           <div className='w-full h-[200px] bg-surface-warm border border-border-subtle'>
 
             </div>
 
-            <Suspense fallback={<div className="border">loading</div>}>
+            <Suspense fallback={<div className="border border-border-subtle text-ink-muted">loading</div>}>
            <ProductList/>
            </Suspense>
 
-            <div className='w-full h-[200px] bg-[red] border'>
+            <div className='w-full h-[200px] bg-surface-warm border border-border-subtle'>
 
             </div>
 
-            <Suspense fallback={<div className="border">loading</div>}>
+            <Suspense fallback={<div className="border border-border-subtle text-ink-muted">loading</div>}>
            <ProductList/>
            </Suspense>
 
 
-           </div> */}
+           </div>
          
      </>
   );

@@ -1,0 +1,39 @@
+{
+  
+  
+  "localExtras": {
+    "shippingMethods": [
+      {
+        "title": "پیک موتوری فوری تهران",
+        "description": "ارسال همان‌روز یا روز کاری بعد در محدوده شهر تهران",
+        "price": 75000
+      },
+      {
+        "title": "پست پیشتاز سراسری",
+        "description": "ارسال به سراسر استان‌ها و شهرهای ایران طی ۲ تا ۴ روز کاری",
+        "price": 95000
+      },
+      {
+        "title": "تیپاکس (پس‌کرایه / درب منزل)",
+        "description": "ارسال سریع بین‌شهری ویژه مراکز استان‌ها و شهرهای اصلی",
+        "price": 120000
+      }
+    ],
+    "discountCodes": [
+      {
+        "code": "NAFAS10",
+        "type": "Percent",
+        "value": 10,
+        "minOrderAmount": 500000,
+        "usageLimit": 500
+      },
+      {
+        "code": "YALDA15",
+        "type": "Percent",
+        "value": 15,
+        "minOrderAmount": 800000,
+        "usageLimit": 300
+      }
+    ]
+  }
+}

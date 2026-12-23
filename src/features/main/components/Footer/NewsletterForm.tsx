@@ -42,11 +42,11 @@ const NewsletterForm = () => {
         value={email}
         onChange={(event) => setEmail(event.target.value)}
         placeholder={newsletterContent.placeholder}
-        className="h-12 min-w-0 flex-1 rounded-[10px] bg-light-surface px-4 text-right text-sm text-light-foreground placeholder:text-light-muted-foreground focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
+        className="h-12 w-full shrink-0 rounded-[12px] border border-border-subtle bg-surface px-4 text-right text-sm text-ink placeholder:text-ink-muted focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white sm:w-auto sm:min-w-0 sm:flex-1"
       />
       <button
         type="submit"
-        className="h-12 shrink-0 cursor-pointer rounded-[10px] bg-light-surface px-6 text-sm font-medium text-light-foreground transition-opacity hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
+        className="h-12 shrink-0 cursor-pointer rounded-[12px] border border-border-subtle bg-surface px-6 text-sm font-medium text-ink transition-colors hover:bg-surface-subtle focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
       >
         {newsletterContent.buttonLabel}
       </button>

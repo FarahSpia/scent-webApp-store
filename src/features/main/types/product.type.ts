@@ -1,6 +1,6 @@
 import type { Response } from "@/src/common/types/api.type"
 
-interface variants {
+ interface variants {
      id:string,
      title:string,
      price:string,
@@ -9,7 +9,80 @@ interface variants {
      isDefault:boolean
 }
 
-interface image{
+interface variantDetail {
+     id:string,
+     productId:string,
+     title:string,
+     sku:string,
+     volume:string,
+     price:number,
+     discount:number,
+     stock:number,
+     isDefault:boolean,
+     isActive:boolean,
+     createdAt:string,
+     updatedAt:string
+}
+
+interface category {
+      id:string,
+      title:string,
+      slug:string,
+      imageUrl:string | null
+}
+interface categoryList {
+     productId:string,
+     categoryId:string,
+     category:category
+}
+
+export interface commentItem {
+     id:string,
+     rate:number,
+     content:string,
+     like:number,
+     dislike:number,
+     createdAt:string,
+     updatedAt:string
+}
+
+export interface productNotes {
+     top?: string[],
+     middle?: string[],
+     base?: string[]
+}
+
+export interface productDetail { 
+     id:string,
+     title:string,
+     slug:string,
+     shortDescription:string,
+     description:string,
+     details:{
+          brand:string,
+          gender:"male" | "female" | "unisex",
+          origin: string,
+          scentFamily?: string,
+          intensity?: string,
+          longevity?: string,
+          recommendedSpaces?: string[],
+          notes?: productNotes | string[]
+     },
+     howToUse:string,
+     Warning:string,
+     rateAvg:number,
+     rateCount:number,
+     isActive:boolean,
+     createdAt:string,
+     updatedAt:string,
+     comments:commentItem[],
+     variants:variantDetail[],
+     images:image[],
+     categories:categoryList[]
+
+}
+
+export interface image{
      id:string,
      url:string,
      alt:string,
@@ -18,6 +91,7 @@ interface image{
      isMain:boolean,
      createdAt:string
 }
+
 
 
 export interface productList {
@@ -44,3 +118,4 @@ interface meta{
 }
 
 export type product_list = Response<productList[]>;
+export type product_detail = Response<productDetail>;
