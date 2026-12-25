@@ -1,6 +1,8 @@
 "use client";
 
 import { useState } from "react";
+import { toast } from "sonner";
+import { useCartStore } from "@/src/common/lib/store/cartStore";
 import type { productList } from "../types/product.type";
 import Image from "next/image";
 import PlaceHolder from "@/src/assets/images/image_placeHolder.webp";
@@ -11,6 +13,7 @@ interface dataList {
 
 export default function Cards({ data }: dataList) {
   const [isFavorite, setIsFavorite] = useState(Boolean(data.isFavorites));
+  const addItem = useCartStore((state) => state.addItem);
 
   const image = data.images?.find((el) => el.isMain === true) ?? data.images?.[0];
   const imageUrl = image?.url ?? PlaceHolder;
@@ -96,10 +99,28 @@ export default function Cards({ data }: dataList) {
         {/* Add to cart button */}
         <button
           type="button"
-          className="mt-4 w-full flex items-center justify-center gap-1.5 rounded-full bg-surface-subtle py-2.5 text-xs font-medium text-ink transition-colors duration-200 hover:bg-primary hover:text-ink-inverse active:scale-[0.98]"
+          disabled={!data.inStock || !defaultVariant}
+          onClick={(e) => {
+            e.preventDefault();
+            e.stopPropagation();
+            if (!defaultVariant || !data.inStock) return;
+            addItem({
+              productId: data.id,
+              variantId: defaultVariant.id,
+              slug: data.slug,
+              title: data.title,
+              variantTitle: defaultVariant.title,
+              imageUrl: typeof imageUrl === "string" ? imageUrl : undefined,
+              price: Number(defaultVariant.price),
+              discount: defaultVariant.discount ?? 0,
+              stock: defaultVariant.stock,
+            });
+            toast.success(`«${data.title}» به سبد خرید اضافه شد`);
+          }}
+          className="mt-4 w-full flex cursor-pointer items-center justify-center gap-1.5 rounded-full bg-surface-subtle py-2.5 text-xs font-medium text-ink transition-colors duration-200 hover:bg-primary hover:text-ink-inverse active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-50"
         >
-          <span>افزودن به سبد</span>
-          <span className="text-sm leading-none">+</span>
+          <span>{data.inStock ? "افزودن به سبد" : "ناموجود"}</span>
+          {data.inStock && <span className="text-sm leading-none">+</span>}
         </button>
       </div>
     </article>

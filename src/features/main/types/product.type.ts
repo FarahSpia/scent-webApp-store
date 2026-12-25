@@ -110,12 +110,39 @@ export interface productList {
       maxPrice:number
 }
 
-interface meta{
-     page:number,
-     limit:number,
-     total:number,
-     totalPage:number
+export interface ProductMeta {
+     page: number,
+     limit: number,
+     total: number,
+     totalPage: number
+}
+
+export type ProductSort = "newest" | "price_asc" | "price_desc" | "rate" | "popular";
+
+export interface ProductListQuery {
+     page?: number,
+     limit?: number,
+     search?: string,
+     categoryId?: number,
+     collectionId?: number,
+     minPrice?: number,
+     maxPrice?: number,
+     inStock?: boolean,
+     isActive?: boolean,
+     minRate?: number,
+     sort?: ProductSort
+}
+
+export interface CategoryItem {
+     id: number,
+     title: string,
+     slug: string,
+     description?: string | null,
+     imageUrl?: string | null,
+     parentId?: number | null,
+     isActive?: boolean
 }
 
 export type product_list = Response<productList[]>;
 export type product_detail = Response<productDetail>;
+export type category_list = Response<CategoryItem[]>;
