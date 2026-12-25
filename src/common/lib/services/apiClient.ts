@@ -85,13 +85,26 @@ async function request<T>(endpoint: string,options: ApiOptions = {}): Promise<T>
   //   if(token) headers.set("Authorization", `Bearer ${token}`);
   // }
 
-  const res = await fetch(url, {
-    ...rest,
-    headers,
-    next,
-    cache,
-    credentials: "include",
-  });
+  let res: Response;
+  try {
+    res = await fetch(url, {
+      ...rest,
+      headers,
+      next,
+      cache,
+      credentials: "include",
+    });
+  } catch {
+    // Network unreachable (offline, DNS, timeout...)
+    throw new ApiError(
+      {
+        success: false,
+        message: "اتصال به سرور برقرار نشد، اتصال اینترنت خود را بررسی کنید",
+        error: { code: "NETWORK_ERROR" },
+      },
+      503
+    );
+  }
 
   const contentType = res.headers.get("content-type");
   const body = contentType?.includes("application/json")

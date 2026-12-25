@@ -13,11 +13,20 @@ const nextConfig: NextConfig = {
     },
   },
 
+  //  async rewrites() {
+  //   return [
+  //     {
+  //       source: "/api/:path*",
+  //       destination: "https://my-first-project-scentbackend-ilf1nb-03f6a5-195-26-26-138.sslip.io/:path*",
+  //     },
+  //   ];
+  // },
+
    async rewrites() {
     return [
       {
         source: "/api/:path*",
-        destination: "https://my-first-project-scentbackend-ilf1nb-03f6a5-195-26-26-138.sslip.io/:path*",
+        destination: "http://localhost:4000/:path*",
       },
     ];
   },

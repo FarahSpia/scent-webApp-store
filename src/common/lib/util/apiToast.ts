@@ -28,6 +28,7 @@ const CODE_MESSAGES: Record<string, string> = {
   INSUFFICIENT_STOCK: "موجودی محصول کافی نیست",
   INTERNAL_ERROR: "خطایی در سرور رخ داده است، لطفاً دوباره تلاش کنید",
   SERVER_ERROR: "خطایی در سرور رخ داده است، لطفاً دوباره تلاش کنید",
+  NETWORK_ERROR: "خطا در برقراری ارتباط با سرور، اتصال اینترنت را بررسی کنید",
 };
 
 const ENGLISH_MESSAGE_PATTERNS: Array<[RegExp, string]> = [
@@ -39,7 +40,7 @@ const ENGLISH_MESSAGE_PATTERNS: Array<[RegExp, string]> = [
   [/too many|rate limit/i, "تعداد درخواست‌ها زیاد است، لطفاً کمی صبر کنید"],
   [/already exists|duplicate/i, "این مورد قبلاً ثبت شده است"],
   [/validation|invalid/i, "اطلاعات واردشده معتبر نیست"],
-  [/network|failed to fetch/i, "خطا در برقراری ارتباط با سرور، اتصال اینترنت را بررسی کنید"],
+  [/network|failed to fetch|fetch failed|econnrefused|enotfound|timeout/i, "خطا در برقراری ارتباط با سرور، اتصال اینترنت را بررسی کنید"],
   [/internal server error|eternal server error|something went wrong/i, "خطایی در سرور رخ داده است، لطفاً دوباره تلاش کنید"],
 ];
 

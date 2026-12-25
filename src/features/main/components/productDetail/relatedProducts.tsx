@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { getProductList } from "../../service/product.service";
-import Cards from "../cards";
+import Cards from "../productCard";
 
 // streamed behind <Suspense>: never blocks the main product content
 export default async function RelatedProducts({currentSlug}:{currentSlug:string}) {

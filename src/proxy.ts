@@ -21,12 +21,20 @@ export async function proxy(req: NextRequest) {
       //       }
       // }
 
-       const res = await fetch(`${process.env.API_URL}/auth/refresh`, {
-      method: "POST",
-      headers: {
-        Cookie: `refreshToken=${refreshToken}`,
-      },
-    });
+       let res: globalThis.Response;
+       try {
+         res = await fetch(`${process.env.API_URL}/auth/refresh`, {
+           method: "POST",
+           headers: {
+             Cookie: `refreshToken=${refreshToken}`,
+           },
+           signal: AbortSignal.timeout(8000),
+         });
+       } catch {
+         // Offline or backend unreachable: let the request continue and
+         // let the page show its offline state instead of crashing.
+         return NextResponse.next();
+       }
 
 
         if(res.ok){
@@ -39,24 +47,34 @@ export async function proxy(req: NextRequest) {
 
         //  console.log("res :",res , "data :" , data);
    
-         for (const cookie of res.headers.getSetCookie()) {
-           const [pair] = cookie.split(";");
-           const [name, ...rest] = pair.split("=");
-           const value = rest.join("=");
+         try {
+           for (const cookie of res.headers.getSetCookie()) {
+             const [pair] = cookie.split(";");
+             const [name, ...rest] = pair.split("=");
+             const value = rest.join("=");
 
-          await setRefreshToken(name.trim(),value);
+            await setRefreshToken(name.trim(),value);
+           }
+     
+           if(data.success && accessToken){
+                //  console.log("set!!!!!!")
+                  await setAccessToken(accessToken)  
+                }
+         } catch {
+           // Cookie write failed: continue with the current session.
          }
-   
-         if(data.success && accessToken){
-              //  console.log("set!!!!!!")
-                await setAccessToken(accessToken)  
-              }
-          return response
+         return response
         }      
    
        
 
-        return NextResponse.redirect(new URL("/login", req.url));   
+        // Only clear the session on a real auth rejection.
+        if (res.status === 401 || res.status === 403) {
+          return NextResponse.redirect(new URL("/login", req.url));
+        }
+
+        // Network/server errors: keep the session and continue.
+        return NextResponse.next();
       }
      
 
