@@ -6,6 +6,8 @@ import HeroSection from '@/src/features/main/components/Landing/HeroSection/Hero
 import CategorySection from '@/src/features/main/components/Landing/catgory/CategorySection';
 import ListCards from "@/src/features/main/components/Landing/ProductSlider/listCards";
 import SuggestionsSection, { SuggestionsSkeleton } from "@/src/features/main/components/Landing/Suggestions/SuggestionsSection";
+import ScentGuideSection from "@/src/features/main/components/Landing/ScentGuide/ScentGuideSection";
+import StorySection from "@/src/features/main/components/Landing/Story/StorySection";
 
 
 function ProductSliderSkeleton() {
@@ -51,6 +53,41 @@ async function ProductList() {
   return <ListCards products={products} categories={categories} />;
 }
 
+async function ScentGuide() {
+  const categoriesRes = await getCategories();
+  const categories = categoriesRes?.data ?? [];
+
+  const preferredTitles = ["خنک و سبز", "گرم و چوبی", "گلی و لطیف"];
+  const preferred = preferredTitles
+    .map((title) => categories.find((cat) => cat.title.trim() === title))
+    .filter((cat): cat is NonNullable<typeof cat> => Boolean(cat));
+  const selectedCategories =
+    preferred.length > 0
+      ? preferred
+      : categories.filter((cat) => (cat._count?.products ?? 1) > 0).slice(0, 3);
+
+  const productResults = await Promise.all(
+    selectedCategories.map((cat) =>
+      getProductList({ limit: 1, page: 1, categoryId: cat.id })
+    )
+  );
+
+  const productSlugByCategory: Record<string, string> = {};
+  selectedCategories.forEach((cat, idx) => {
+    const firstProduct = productResults[idx]?.data?.[0];
+    if (firstProduct?.slug) {
+      productSlugByCategory[String(cat.id)] = firstProduct.slug;
+    }
+  });
+
+  return (
+    <ScentGuideSection
+      categories={selectedCategories}
+      productSlugByCategory={productSlugByCategory}
+    />
+  );
+}
+
 export default function Home() {
   return (
     <>
@@ -62,6 +99,10 @@ export default function Home() {
       <Suspense fallback={<SuggestionsSkeleton />}>
         <SuggestionsSection />
       </Suspense>
+      <Suspense fallback={null}>
+        <ScentGuide />
+      </Suspense>
+      <StorySection />
     </>
   );
 }
