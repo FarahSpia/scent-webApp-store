@@ -7,7 +7,7 @@ import { useDebounce } from "@/src/common/lib/hook/useDebounce";
 import Cards from "../productCard";
 import FilterSidebar, { SORT_OPTIONS } from "./filterSidebar";
 import type {
-  CategoryItem,
+  CategoryItem_productList,
   ProductMeta,
   ProductSort,
   productList,
@@ -16,7 +16,7 @@ import type {
 interface ProductListClientProps {
   products: productList[];
   meta?: ProductMeta;
-  categories: CategoryItem[];
+  categories: CategoryItem_productList[];
   initialQuery: {
     page: number;
     search: string;
@@ -85,9 +85,12 @@ export default function ProductListClient({
 
   const debouncedSearch = useDebounce(searchInput, 1000);
 
-  useEffect(() => {
+  // sync the input when the url query changes (back button, reset, etc.)
+  const [prevInitialSearch, setPrevInitialSearch] = useState(initialQuery.search);
+  if (prevInitialSearch !== initialQuery.search) {
+    setPrevInitialSearch(initialQuery.search);
     setSearchInput(initialQuery.search);
-  }, [initialQuery.search]);
+  }
 
   const updateParams = (
     updates: Record<string, string | undefined>,
@@ -434,10 +437,8 @@ export default function ProductListClient({
           ) : (
             <ul className="grid grid-cols-2 gap-3 sm:gap-4 xl:grid-cols-3">
               {products.map((item) => (
-                <li key={item.id}>
-                  <Link href={`/product/${item.slug}`} className="block h-full">
-                    <Cards data={item} />
-                  </Link>
+                <li key={item.id} className="h-full">
+                  <Cards data={item} />
                 </li>
               ))}
             </ul>

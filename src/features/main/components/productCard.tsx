@@ -4,6 +4,7 @@ import { useState } from "react";
 import { toast } from "sonner";
 import { useCartStore } from "@/src/common/lib/store/cartStore";
 import type { productList } from "../types/product.type";
+import Link from "next/link";
 import Image from "next/image";
 import PlaceHolder from "@/src/assets/images/image_placeHolder.webp";
 
@@ -16,8 +17,9 @@ export default function Cards({ data }: dataList) {
   const addItem = useCartStore((state) => state.addItem);
 
   const image = data.images?.find((el) => el.isMain === true) ?? data.images?.[0];
-  const imageUrl = image?.url ?? PlaceHolder;
+  const imageUrl = image?.url?.trim() ? image.url : PlaceHolder;
   const alt = image?.alt ?? data.title ?? "تصویر محصول";
+  const href = `/product/${data.slug}`;
 
   const defaultVariant =
     data.variants?.find((v) => v.isDefault) ?? data.variants?.[0];
@@ -34,15 +36,18 @@ export default function Cards({ data }: dataList) {
     >
       {/* Image container */}
       <div className="relative w-full aspect-square overflow-hidden rounded-[15px] bg-surface-warm">
-        <Image
-          unoptimized
-          loading="eager"
-          alt={alt}
-          src={imageUrl}
-          fill
-          sizes="(max-width: 640px) 240px, (max-width: 1024px) 260px, 25vw"
-          className="object-cover transition-transform duration-500 ease-out group-hover:scale-105"
-        />
+        <Link href={href} draggable={false} className="block h-full w-full" aria-label={data.title}>
+          <Image
+            unoptimized
+            loading="eager"
+            draggable={false}
+            alt={alt}
+            src={imageUrl}
+            fill
+            sizes="(max-width: 640px) 240px, (max-width: 1024px) 260px, 25vw"
+            className="object-cover select-none transition-transform duration-500 ease-out group-hover:scale-105"
+          />
+        </Link>
 
         {/* Favorite button */}
         <button
@@ -79,7 +84,9 @@ export default function Cards({ data }: dataList) {
         ) : null}
 
         <h3 className="mt-1 text-[15px] font-bold text-ink line-clamp-1">
-          {data.title}
+          <Link href={href} className="transition-colors hover:text-botanical">
+            {data.title}
+          </Link>
         </h3>
 
         {data.shortDescription ? (
@@ -89,7 +96,7 @@ export default function Cards({ data }: dataList) {
         ) : null}
 
         {/* Price */}
-        <div className="mt-3 flex items-baseline gap-1 text-ink">
+        <div className="mt-auto pt-3 flex items-baseline gap-1 text-ink">
           <span className="text-sm font-bold">{formattedPrice}</span>
           {formattedPrice ? (
             <span className="text-[11px] font-medium text-ink-secondary">تومان</span>

@@ -28,7 +28,6 @@ export async function create_comment(
   );
 
   if (response.success) {
-    // refresh the cached product detail so the new comment shows up
     updateTag(`productDetail=${formData.get("slug")}`);
   }
 

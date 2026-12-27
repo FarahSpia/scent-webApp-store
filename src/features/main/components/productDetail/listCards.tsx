@@ -1,5 +1,5 @@
-import type { productList } from "../types/product.type";
-import Cards from "./productCard";
+import type { productList } from "../../types/product.type";
+import Cards from "../productCard";
 
 export default function Lists({ products }: { products: productList[] }) {
   return (

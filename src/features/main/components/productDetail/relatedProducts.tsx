@@ -4,7 +4,7 @@ import Cards from "../productCard";
 
 // streamed behind <Suspense>: never blocks the main product content
 export default async function RelatedProducts({currentSlug}:{currentSlug:string}) {
-  const lists = await getProductList();
+  const lists = await getProductList({ limit: 8, page: 1 });
   const products = (lists?.data ?? []).filter((p) => p.slug !== currentSlug).slice(0, 4);
 
   if (products.length === 0) return null;
@@ -18,9 +18,7 @@ export default async function RelatedProducts({currentSlug}:{currentSlug:string}
       <ul className="grid grid-cols-4 gap-4 max-lg:grid-cols-2">
         {products.map((p) => (
           <li key={p.id}>
-            <Link href={`/product/${p.slug}`} className="block h-full">
-              <Cards data={p} />
-            </Link>
+            <Cards data={p} />
           </li>
         ))}
       </ul>

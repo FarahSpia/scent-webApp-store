@@ -133,7 +133,7 @@ export interface ProductListQuery {
      sort?: ProductSort
 }
 
-export interface CategoryItem {
+export interface CategoryItem_productList {
      id: number,
      title: string,
      slug: string,
@@ -143,6 +143,21 @@ export interface CategoryItem {
      isActive?: boolean
 }
 
+export interface CategoryItem_landing {
+     id: string | number;
+     title: string;
+     slug: string;
+     description?: string | null;
+     imageUrl?: string | null;
+     parentId?: string | number | null;
+     _count?: {
+          products: number;
+          children: number;
+     };
+}
+
 export type product_list = Response<productList[]>;
 export type product_detail = Response<productDetail>;
-export type category_list = Response<CategoryItem[]>;
+
+export type category_productList = Response<CategoryItem_productList>;
+export type category_list_landing = Response<CategoryItem_landing>;
