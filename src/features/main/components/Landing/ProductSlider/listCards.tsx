@@ -2,16 +2,16 @@
 
 import { useRef, useState } from "react";
 import Link from "next/link";
-import type { categoryItem, productList } from "../../../types/product.type";
+import type { CategoryItem_landing, productList } from "../../../types/product.type";
 import { getFilteredSliderProducts } from "../../../service/product.action";
-import Cards from "./Cards";
+import Cards from "../../productCard";
 
 const PREFERRED_SCENT_FILTERS = ["خنک و سبز", "گلی و لطیف", "گرم و چوبی"];
 const MAX_SLIDER_PRODUCTS = 7;
 
 interface ListsProps {
   products: productList[];
-  categories?: categoryItem[];
+  categories?: CategoryItem_landing[];
 }
 
 export default function Lists({ products, categories }: ListsProps) {
@@ -68,7 +68,7 @@ export default function Lists({ products, categories }: ListsProps) {
   const safeCategories = categories ?? [];
   const matchedTabs = PREFERRED_SCENT_FILTERS.map((label) =>
     safeCategories.find((cat) => cat.title.trim() === label)
-  ).filter((cat): cat is categoryItem => Boolean(cat));
+  ).filter((cat): cat is CategoryItem_landing => Boolean(cat));
 
   const filterTabs = (matchedTabs.length > 0 ? matchedTabs : safeCategories.slice(0, 3)).map(
     (cat) => ({

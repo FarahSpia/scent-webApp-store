@@ -35,11 +35,13 @@ export async function handleAsyncAction<T>(
        return Error;
     }
     
+    console.log("Unexpected Error : ", error)
+
     return {
         success:false,
-        message:"eternal server error",
-        status:500,
-        error:error
+        message:"اتصال به سرور برقرار نشد، اتصال اینترنت خود را بررسی کنید",
+        status:503,
+        error:{ code: "NETWORK_ERROR" }
     }
 
 
