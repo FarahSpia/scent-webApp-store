@@ -121,8 +121,13 @@ export interface categoryItem {
      id: string | number;
      title: string;
      slug: string;
+     description?: string | null;
      imageUrl?: string | null;
      parentId?: string | number | null;
+     _count?: {
+          products: number;
+          children: number;
+     };
 }
 
 export type product_list = Response<productList[]>;
