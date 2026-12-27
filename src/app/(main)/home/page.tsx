@@ -5,6 +5,7 @@ import { Suspense } from "react";
 import HeroSection from '@/src/features/main/components/Landing/HeroSection/HeroSection';
 import CategorySection from '@/src/features/main/components/Landing/catgory/CategorySection';
 import ListCards from "@/src/features/main/components/Landing/ProductSlider/listCards";
+import SuggestionsSection, { SuggestionsSkeleton } from "@/src/features/main/components/Landing/Suggestions/SuggestionsSection";
 
 
 function ProductSliderSkeleton() {
@@ -57,6 +58,9 @@ export default function Home() {
       <CategorySection />
       <Suspense fallback={<ProductSliderSkeleton />}>
         <ProductList />
+      </Suspense>
+      <Suspense fallback={<SuggestionsSkeleton />}>
+        <SuggestionsSection />
       </Suspense>
     </>
   );
