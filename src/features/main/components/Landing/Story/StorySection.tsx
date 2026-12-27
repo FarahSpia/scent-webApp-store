@@ -38,13 +38,13 @@ export default function StorySection() {
         </div>
 
         {/* Lifestyle image */}
-        <div className="relative mt-6 aspect-[16/10] w-full h-[448px] overflow-hidden rounded-[24px] border border-border-subtle bg-surface-warm sm:mt-8 md:aspect-[21/9]">
+        <div className="relative mt-6 aspect-[16/10] w-full overflow-hidden rounded-[20px] border border-border-subtle bg-surface-warm sm:mt-8 sm:rounded-[24px] md:aspect-auto md:h-[448px]">
           <Image
             src={HeroImage}
             alt={storyContent.imageAlt}
             fill
             placeholder="blur"
-            sizes="(min-width: 1540px) 1400px, 100vw"
+            sizes="(max-width: 768px) 100vw, (min-width: 1540px) 1400px, 100vw"
             className="object-cover object-center"
           />
         </div>

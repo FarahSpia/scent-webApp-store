@@ -1,6 +1,6 @@
 
 import { getAccessToken } from '@/src/common/lib/services/authToken';
-import { getCategories, getProductList, getUserProductList } from "@/src/features/main/service/product.service";
+import { getCategories, getProductDetail, getProductList, getUserProductList } from "@/src/features/main/service/product.service";
 import { Suspense } from "react";
 import HeroSection from '@/src/features/main/components/Landing/HeroSection/HeroSection';
 import CategorySection from '@/src/features/main/components/Landing/catgory/CategorySection';
@@ -8,6 +8,8 @@ import ListCards from "@/src/features/main/components/Landing/ProductSlider/list
 import SuggestionsSection, { SuggestionsSkeleton } from "@/src/features/main/components/Landing/Suggestions/SuggestionsSection";
 import ScentGuideSection from "@/src/features/main/components/Landing/ScentGuide/ScentGuideSection";
 import StorySection from "@/src/features/main/components/Landing/Story/StorySection";
+import CommentsSection from "@/src/features/main/components/Landing/Comments/CommentsSection";
+import type { LandingComment } from "@/src/features/main/components/Landing/Comments/commentsData";
 
 
 function ProductSliderSkeleton() {
@@ -88,6 +90,28 @@ async function ScentGuide() {
   );
 }
 
+async function LandingComments() {
+  const listRes = await getProductList({ limit: 3, page: 1 });
+  const products = listRes?.data ?? [];
+  const details = await Promise.all(
+    products.map((p) => getProductDetail(p.slug))
+  );
+
+  const realComments: LandingComment[] = details.flatMap((res) => {
+    const product = res?.data;
+    if (!product?.comments?.length) return [];
+    return product.comments.map((c) => ({
+      id: c.id,
+      rate: c.rate,
+      content: c.content,
+      author: "خریدار نَفَس",
+      productTitle: product.title,
+    }));
+  });
+
+  return <CommentsSection comments={realComments.slice(0, 3)} />;
+}
+
 export default function Home() {
   return (
     <>
@@ -103,6 +127,9 @@ export default function Home() {
         <ScentGuide />
       </Suspense>
       <StorySection />
+      <Suspense fallback={<CommentsSection />}>
+        <LandingComments />
+      </Suspense>
     </>
   );
 }

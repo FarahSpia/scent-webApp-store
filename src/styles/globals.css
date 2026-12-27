@@ -128,3 +128,53 @@
     font-family: vazir;
   }
 }
+
+@keyframes singleStarPop {
+  0% {
+    opacity: 0;
+    transform: scale(0.35) rotate(-18deg);
+  }
+  35% {
+    opacity: 1;
+    transform: scale(1.7) rotate(6deg);
+    filter: drop-shadow(0 0 12px rgba(234, 179, 8, 0.75));
+  }
+  72% {
+    opacity: 1;
+    transform: scale(2.05) rotate(-4deg);
+    filter: drop-shadow(0 0 18px rgba(234, 179, 8, 0.9));
+  }
+  100% {
+    opacity: 0;
+    transform: scale(2.65) rotate(14deg);
+    filter: drop-shadow(0 0 0 rgba(234, 179, 8, 0));
+  }
+}
+
+@keyframes starBurstOut {
+  0% {
+    opacity: 0;
+    transform: translate(var(--burst-from-x, 0px), 0px) scale(0.2) rotate(-35deg);
+  }
+  55% {
+    opacity: 1;
+    transform: translate(0px, -8px) scale(1.25) rotate(10deg);
+  }
+  80% {
+    transform: translate(0px, 2px) scale(0.95) rotate(-4deg);
+  }
+  100% {
+    opacity: 1;
+    transform: translate(0px, 0px) scale(1) rotate(0deg);
+  }
+}
+
+@keyframes starFloat {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
