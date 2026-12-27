@@ -117,5 +117,14 @@ interface meta{
      totalPage:number
 }
 
+export interface categoryItem {
+     id: string | number;
+     title: string;
+     slug: string;
+     imageUrl?: string | null;
+     parentId?: string | number | null;
+}
+
 export type product_list = Response<productList[]>;
 export type product_detail = Response<productDetail>;
+export type category_list = Response<categoryItem[]>;
