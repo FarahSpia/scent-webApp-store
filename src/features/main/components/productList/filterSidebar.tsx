@@ -64,13 +64,17 @@ export default function FilterSidebar({
   const debouncedMaxPrice = useDebounce(draftMaxPrice, 1000);
 
   // Keep sliders synced if filters are cleared/changed externally
-  useEffect(() => {
+  const [prevCommittedMin, setPrevCommittedMin] = useState<number>(committedMin);
+  if (prevCommittedMin !== committedMin) {
+    setPrevCommittedMin(committedMin);
     setDraftMinPrice(committedMin);
-  }, [committedMin]);
+  }
 
-  useEffect(() => {
+  const [prevCommittedMax, setPrevCommittedMax] = useState<number>(committedMax);
+  if (prevCommittedMax !== committedMax) {
+    setPrevCommittedMax(committedMax);
     setDraftMaxPrice(committedMax);
-  }, [committedMax]);
+  }
 
   // Apply price filters 1s after user stops dragging
   useEffect(() => {

@@ -6,7 +6,7 @@ import type { InputProps } from "./input-type";
 import { toEnglishDigits, toPersianDigits } from "@/src/common/lib/util/digits";
 
 
-export default function PasswordInput ({name,InputValueDefault,type,id,placeHolder,icon,label,errors,email,setEmail}:InputProps) {
+export default function PasswordInput ({name,InputValueDefault,type,id,placeHolder,label,errors,email,setEmail}:InputProps) {
 
     const [show,setShow] = useState<boolean>(false);
 
