@@ -1,7 +1,8 @@
+"use client"
 import Image from "next/image";
 import Link from "next/link";
 import Fragrance2 from "@/src/assets/images/suggestion.webp";
-import { getProductList } from "@/src/features/main/service/product.service";
+// import { getProductList } from "@/src/features/main/service/product.service";
 import type { productList } from "@/src/features/main/types/product.type";
 import { suggestionsContent } from "./suggestionsData";
 
@@ -39,11 +40,12 @@ interface SuggestionsSectionProps {
   products?: productList[];
 }
 
-export default async function SuggestionsSection({
+export default function SuggestionsSection({
   products,
 }: SuggestionsSectionProps) {
   const sourceProducts =
-    products ?? (await getProductList({ limit: 2, page: 1 }))?.data ?? [];
+    products ??  [];
+    //(await getProductList({ limit: 2, page: 1 }))?.data ??
 
   const featured = sourceProducts.slice(0, 2);
   if (featured.length === 0) return null;

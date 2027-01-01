@@ -1,4 +1,7 @@
+"use client"; 
+
 import Link from "next/link";
+import { motion } from "framer-motion";
 import { categories, categoryContent } from "./categoryData";
 import type { CategoryIcon } from "./categoryData";
 
@@ -9,17 +12,37 @@ const categoryIcons: Record<CategoryIcon, string> = {
   diffuser: "M9 21h6v-8H9v8Zm3-8L9 4m3 9 3-9m-2 7 3-6.5",
 };
 
-const CategorySection = () => {
+export default function CategorySection() {
   return (
-    <section dir="rtl" aria-labelledby="category-title" className="w-full">
+    <section dir="rtl" aria-labelledby="category-title" className="w-full overflow-hidden">
       <div className="mx-auto w-full max-w-[1600px] px-4 pt-10 sm:px-6 lg:px-8">
-        <h2 id="category-title" className="text-lg font-bold text-ink md:text-xl">
+        
+        {/* انیمیت عنوان بخش */}
+        <motion.h2 
+          id="category-title" 
+          initial={{ opacity: 0, x: -30 }}
+          whileInView={{ opacity: 1, x: 0 }}
+          viewport={{ once: true, margin: "-50px" }}
+          transition={{ duration: 0.6, ease: "easeOut" }}
+          className="text-lg font-bold text-ink md:text-xl"
+        >
           {categoryContent.title}
-        </h2>
+        </motion.h2>
 
+        {/* لیست کارت‌ها */}
         <ul className="mt-5 grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
-          {categories.map((item) => (
-            <li key={item.id}>
+          {categories.map((item, index) => (
+            <motion.li
+              key={item.id}
+              initial={{ opacity: 0, x: -60 }} // شروع از سمت چپ صفحه
+              whileInView={{ opacity: 1, x: 0 }}  // حرکت به موقعیت اصلی
+              viewport={{ once: true, margin: "-50px" }} // یک‌بار اجرا شدن هنگام ورود به دید کاربر
+              transition={{
+                duration: 0.6,
+                delay: index * 0.12, // تأخیر پلکانی برای کارت‌ها (Stagger effect)
+                ease: [0.16, 1, 0.3, 1], // انحنای نرم و حرفه‌ای (Expo Out)
+              }}
+            >
               <Link
                 href={item.href}
                 className="group flex h-full min-h-[128px] flex-col gap-1 rounded-[16px] border border-border-subtle bg-surface p-4 transition-colors hover:border-border-default hover:shadow-card focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-border-strong sm:p-5"
@@ -41,12 +64,10 @@ const CategorySection = () => {
                   <path d={categoryIcons[item.icon]} />
                 </svg>
               </Link>
-            </li>
+            </motion.li>
           ))}
         </ul>
       </div>
     </section>
   );
-};
-
-export default CategorySection;
+}

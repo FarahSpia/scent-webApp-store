@@ -1,4 +1,3 @@
-
 import { getAccessToken } from '@/src/common/lib/services/authToken';
 import { getCategories, getProductDetail, getProductList, getUserProductList } from "@/src/features/main/service/product.service";
 import { Suspense } from "react";
@@ -104,7 +103,7 @@ async function LandingComments() {
       id: c.id,
       rate: c.rate,
       content: c.content,
-      author: "خریدار نَفَس",
+      author: "خریدار نَفَس", 
       productTitle: product.title,
     }));
   });
@@ -121,7 +120,7 @@ export default function Home() {
         <ProductList />
       </Suspense>
       <Suspense fallback={<SuggestionsSkeleton />}>
-        <SuggestionsSection />
+        <SuggestionsSection /> {/*it not client side need fixed*/}
       </Suspense>
       <Suspense fallback={null}>
         <ScentGuide />
